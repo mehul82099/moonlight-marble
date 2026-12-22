@@ -1,0 +1,25 @@
+name: IG probe (diagnostic, manual only)
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: What an unauthenticated runner sees
+        run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+          for u in \
+            "https://www.instagram.com/reel/DWbho1wis5H/" \
+            "https://www.instagram.com/p/DWbho1wis5H/embed/captioned/" \
+            "https://api.instagram.com/oembed/?url=https://www.instagram.com/reel/DWbho1wis5H/" \
+            "https://www.instagram.com/api/v1/oembed/?url=https://www.instagram.com/reel/DWbho1wis5H/" ; do
+            code=$(curl -s -o /tmp/out -w "%{http_code}" -A "$UA" -H "Accept-Language: en-US,en;q=0.9" --max-time 25 "$u" || echo "curl-failed")
+            echo "URL      : $u"
+            echo "status   : $code"
+            echo "bytes    : $(wc -c </tmp/out 2>/dev/null || echo 0)"
+            echo "title    : $(grep -o '<title>[^<]*</title>' /tmp/out | head -1)"
+            echo "og:desc  : $(grep -o 'property="og:description" content="[^"]\{0,120\}' /tmp/out | head -1)"
+            echo "login    : $(grep -c -i 'login' /tmp/out)"
+            echo "viewcount: $(grep -c -i 'view_count\|play_count' /tmp/out)"
+            echo "---"
+          done
