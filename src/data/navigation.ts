@@ -1,0 +1,149 @@
+export interface NavVisualItem {
+  label: string;
+  href: string;
+  image: string;
+  alt: string;
+}
+
+export interface NavItem {
+  label: string;
+  href?: string;
+  badge?: string;
+  children?: { label: string; href: string }[];
+  visuals?: NavVisualItem[];
+}
+
+export const HEADER_NAV: NavItem[] = [
+  {
+    label: "House of Moonlight",
+    href: "/about",
+    children: [
+      { label: "About Us", href: "/about" },
+      { label: "How It Works", href: "/how-it-works" },
+      { label: "Planning Guides & FAQs", href: "/faq" },
+      { label: "Client Reviews", href: "/testimonials" },
+      { label: "Contact & Consultation", href: "/contact" },
+    ],
+    visuals: [
+      {
+        label: "About Our Studio",
+        href: "/about",
+        image: "/media/craft-atelier.svg",
+        alt: "Moonlight Star Marble Hub architectural design overview",
+      },
+      {
+        label: "5-Step Process",
+        href: "/how-it-works",
+        image: "/media/design-hub-plan.svg",
+        alt: "Custom 3D temple design consultation workflow",
+      },
+      {
+        label: "Consultation & DM",
+        href: "/contact",
+        image: "/media/hero-sanctuary.svg",
+        alt: "Custom marble sanctuary consultation",
+      },
+    ],
+  },
+  {
+    label: "Our Creations",
+    children: [
+      { label: "Pooja Rooms", href: "/pooja-rooms" },
+      { label: "Marble Temples", href: "/marble-temples" },
+      { label: "Custom Sanctuaries", href: "/custom-sanctuaries" },
+    ],
+    visuals: [
+      {
+        label: "Pooja Rooms",
+        href: "/pooja-rooms",
+        image: "/media/tier-grand.svg",
+        alt: "Full-room marble pooja sanctuary concept",
+      },
+      {
+        label: "Marble Temples",
+        href: "/marble-temples",
+        image: "/media/tier-classic.svg",
+        alt: "Classic fluted-pillar marble temple concept",
+      },
+      {
+        label: "Compact Alcoves",
+        href: "/marble-temples#configurations",
+        image: "/media/tier-compact.svg",
+        alt: "Compact apartment wall marble temple concept",
+      },
+      {
+        label: "Custom Sanctuaries",
+        href: "/custom-sanctuaries",
+        image: "/media/tier-bespoke.svg",
+        alt: "Custom 3D architectural marble sanctuary elevation",
+      },
+    ],
+  },
+  {
+    label: "Services",
+    children: [
+      { label: "Worldwide Dispatch Inquiries", href: "/international" },
+      { label: "For Interior Designers", href: "/for-designers" },
+      { label: "Custom 3D Design Workflow", href: "/how-it-works" },
+    ],
+    visuals: [
+      {
+        label: "International Dispatch",
+        href: "/international",
+        image: "/media/international-crate.svg",
+        alt: "Protective modular crating for marble temple dispatch",
+      },
+      {
+        label: "Interior Designers",
+        href: "/for-designers",
+        image: "/media/design-hub-plan.svg",
+        alt: "2D and 3D design coordination for architects",
+      },
+    ],
+  },
+  { label: "How It Works", href: "/how-it-works" },
+  { label: "For Designers", href: "/for-designers" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Contact", href: "/contact" },
+];
+
+export const FOOTER_COLUMNS = [
+  {
+    title: "Moonlight Star",
+    links: [
+      { label: "About Us", href: "/about" },
+      { label: "How It Works", href: "/how-it-works" },
+      { label: "Client Reviews", href: "/testimonials" },
+      { label: "Contact Us", href: "/contact" },
+    ],
+  },
+  {
+    title: "Creations",
+    links: [
+      { label: "Marble Temples", href: "/marble-temples" },
+      { label: "Pooja Rooms", href: "/pooja-rooms" },
+      { label: "Custom Sanctuaries", href: "/custom-sanctuaries" },
+      { label: "For Interior Designers", href: "/for-designers" },
+      { label: "International Enquiries", href: "/international" },
+    ],
+  },
+  {
+    title: "Legal",
+    links: [
+      { label: "Privacy Policy", href: "/privacy-policy" },
+      { label: "Terms & Conditions", href: "/terms-and-conditions" },
+    ],
+  },
+  {
+    title: "Planning & Help",
+    links: [
+      { label: "FAQs", href: "/faq" },
+      { label: "Book Consultation", href: "/#enquire" },
+      {
+        label: "Instagram (@moonlightstarmarblehub)",
+        href: "https://www.instagram.com/moonlightstarmarblehub/",
+        external: true,
+      },
+    ],
+  },
+];

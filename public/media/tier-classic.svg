@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Classic fluted-pillar marble temple pavilion concept">
+  <defs>
+    <linearGradient id="pBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#221d17" />
+      <stop offset="100%" stop-color="#120f0c" />
+    </linearGradient>
+    <linearGradient id="pGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#edd06d" />
+      <stop offset="100%" stop-color="#9e7308" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#pBg)" />
+  <polygon points="400,105 310,205 490,205" fill="#faf5ea" stroke="url(#pGold)" stroke-width="2.5" />
+  <rect x="230" y="205" width="340" height="45" fill="#fffdf8" stroke="url(#pGold)" stroke-width="2" />
+  <rect x="155" y="250" width="490" height="530" fill="#fff8ec" stroke="url(#pGold)" stroke-width="2.5" />
+  <rect x="180" y="265" width="34" height="500" fill="#efe6d3" stroke="#b8860b" />
+  <rect x="586" y="265" width="34" height="500" fill="#efe6d3" stroke="#b8860b" />
+  <path d="M214 385 Q305 290 400 330 Q495 290 586 385" fill="none" stroke="url(#pGold)" stroke-width="4" />
+  <circle cx="400" cy="485" r="85" fill="none" stroke="url(#pGold)" stroke-width="2" />
+  <circle cx="400" cy="485" r="64" fill="#f7ebd0" />
+  <rect x="130" y="780" width="540" height="90" rx="4" fill="#faf5ea" stroke="url(#pGold)" stroke-width="2" />
+  <rect x="260" y="715" width="280" height="65" fill="#efe6d3" stroke="#b8860b" />
+</svg>

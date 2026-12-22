@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Custom 3D architectural CAD marble temple elevation concept">
+  <rect width="800" height="1000" fill="#171411" />
+  <g stroke="#b8860b" stroke-opacity="0.22" stroke-width="1">
+    <line x1="0" y1="200" x2="800" y2="200" />
+    <line x1="0" y1="400" x2="800" y2="400" />
+    <line x1="0" y1="600" x2="800" y2="600" />
+    <line x1="0" y1="800" x2="800" y2="800" />
+    <line x1="200" y1="0" x2="200" y2="1000" />
+    <line x1="400" y1="0" x2="400" y2="1000" />
+    <line x1="600" y1="0" x2="600" y2="1000" />
+  </g>
+  <!-- 3D Isometric Wireframe + Solid Marble Cutaway -->
+  <polygon points="400,130 620,250 400,370 180,250" fill="#fffbf0" fill-opacity="0.08" stroke="#d4af37" stroke-width="2" />
+  <polygon points="180,250 400,370 400,770 180,650" fill="#fffbf0" fill-opacity="0.14" stroke="#d4af37" stroke-width="2" />
+  <polygon points="620,250 400,370 400,770 620,650" fill="#b8860b" fill-opacity="0.14" stroke="#d4af37" stroke-width="2" />
+  <!-- Inner Arch Wireframe -->
+  <path d="M235 675 V420 C235 360 345 360 345 455 V735" fill="none" stroke="#fffbf0" stroke-width="2.2" />
+  <path d="M455 735 V455 C455 360 565 360 565 420 V675" fill="none" stroke="#f2d675" stroke-width="2.2" />
+  <circle cx="400" cy="480" r="65" fill="none" stroke="#d4af37" stroke-dasharray="6 6" stroke-width="1.8" />
+  <!-- Architectural Dimension Callout Ticks -->
+  <line x1="180" y1="840" x2="620" y2="840" stroke="#d4af37" stroke-width="1.5" />
+  <line x1="180" y1="825" x2="180" y2="855" stroke="#d4af37" stroke-width="1.5" />
+  <line x1="620" y1="825" x2="620" y2="855" stroke="#d4af37" stroke-width="1.5" />
+  <text x="400" y="880" text-anchor="middle" fill="#e5c158" font-family="sans-serif" font-size="22" letter-spacing="4">3D CAD PROPORTION</text>
+</svg>

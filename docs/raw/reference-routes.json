@@ -1,0 +1,1382 @@
+{
+  "routes": [
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/",
+      "title": "Best Marble Temple Manufacturer India - Marble Temple Online",
+      "desc": "As the Best Marble Temple Manufacturer, we craft exquisite Dream Temples, designed to fit every style and budget. Contact us today for custom solutions!",
+      "canonical": "https://www.tilakstonearts.com/",
+      "h1": [
+        "Your Spiritual Connection, Made Simple  – Tilak Stone Arts"
+      ],
+      "h2_count": 14,
+      "h2_sample": [
+        "From first call to first prayer, in five steps",
+        "Before you choose us, see where we work",
+        "Inside the workshop where your Dream Temple is made",
+        "Experience the Future with TSA",
+        "Our Clients",
+        "Explore Our Projects",
+        "2,500+ Happy Families",
+        "2,500+ Happy Families",
+        "EXPERIENCE CENTRES",
+        "TSA Guides"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Tell us about your space",
+        "See your design",
+        "Confirm your order",
+        "Approve your temple",
+        "Delivered and installed",
+        "Tell us about your space",
+        "1Cut and carved to your approved drawing",
+        "2Inlay, set piece by piece"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/jaipur-experience-centre",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/jaipur-experience-centre",
+      "title": "Explore Stunning Pooja Room Designs at Tilak Stone Arts Center",
+      "desc": "Explore Tilak Stone Arts&#x27; Experience Center for exquisite pooja rooms and marble temples. Discover bespoke designs that transform your sacred spaces into serene retreats.",
+      "canonical": "https://www.tilakstonearts.com/about/jaipur-experience-centre",
+      "h1": [
+        "VISIT OUR STORE",
+        "TSA Experience Center"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "The Journey of Creation  Welcome to Our Experience Center",
+        "HOUSE OF TILAK",
+        "Featured In"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/order-marble-temple-for-home",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/order-marble-temple-for-home",
+      "title": "Order Marble Temple for Home – Elegant and Sacred Designs",
+      "desc": "Order your Marble Temple for Home today from Tilak Stone Arts. Enhance your living space with handcrafted beauty. Shop now and elevate your home!",
+      "canonical": "https://www.tilakstonearts.com/order-marble-temple-for-home",
+      "h1": [
+        "How it Works"
+      ],
+      "h2_count": 13,
+      "h2_sample": [
+        "Your Dream Templein Five Steps",
+        "Get Started with our 5 Step Easy Process",
+        "Lets Connect One on One",
+        "Start With your Design",
+        "Place The Order",
+        "YOU ARE HALF WAY THERE ! YOUR ORDER IS IN PROCESS",
+        "Approval",
+        "Hurrah! Complete payment has been made!",
+        "Delivery and Installation",
+        "Understand your Order Type"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Discover",
+        "Design",
+        "Handcraft",
+        "Assemble",
+        "Install &amp; Bless"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/blog",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/blog",
+      "title": "Blog Title",
+      "desc": "Blog Description",
+      "canonical": "https://www.tilakstonearts.com/blog",
+      "h1": [
+        "Our Blogs"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "Our Latest Blog Post",
+        "Our Trending Blog Posts",
+        ""
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/premium-marble-temple-for-home",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/premium-marble-temple-for-home",
+      "title": "Premium Marble Temple for Home - Tilak Stone Arts",
+      "desc": "Get a Premium Marble Temple for Home from Tilak Stone Arts. Elevate your home with exquisite craftsmanship. Contact us now for custom designs and delivery!",
+      "canonical": "https://www.tilakstonearts.com/premium-marble-temple-for-home",
+      "h1": [
+        "Let&#x27;s Get Started With  Your Dream Temple"
+      ],
+      "h2_count": 13,
+      "h2_sample": [
+        "Before you choose us, see where we work",
+        "Inside the workshop where your Dream Temple is made",
+        "All we Need is your Space Dimensions and Pictures",
+        "From first call to first prayer, in five steps",
+        "Explore Our Projects",
+        "EXPERIENCE CENTRES",
+        "Our Clients",
+        "Dream Temple Review",
+        "Dream Temple Review",
+        "Dream Temple for Every Budget"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Tell us about your space",
+        "1Cut and carved to your approved drawing",
+        "2Inlay, set piece by piece",
+        "3Gold and colour, painted by hand",
+        "4Fully assembled before dispatch",
+        "Start your Dream Temple with a free consultation",
+        "Tell us about your space",
+        "See your design"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/privacy-policy",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/privacy-policy",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/privacy-policy",
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/marble-home-temple-international",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/marble-home-temple-international",
+      "title": "Marble Home Temple International - Tilak Stone Arts",
+      "desc": "Discover the Tilak Stone Arts collection. Elevate your space with beautiful, handcrafted marble temples. Shop now for timeless elegance!",
+      "canonical": "https://www.tilakstonearts.com/marble-home-temple-international",
+      "h1": [
+        "DELIVERING LUXURY MARBLE TEMPLES FOR HOME AROUND THE WORLD"
+      ],
+      "h2_count": 9,
+      "h2_sample": [
+        "India’s only Modular Temple brand providing End to End Solutions",
+        "Dream Temples Built Upon Faith, Crafted with Devotion",
+        "What sets TSA International Apart",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Bringing Dream Temples to Every Corner of the Globe",
+        "Dream Temple for Every Budget",
+        "Explore Our Projects",
+        "Understand your Shipping Timelines",
+        "Start your Pooja Room Journey Today"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order",
+        "Approval",
+        "Delivery &amp; Installation",
+        "Lets connected one on one",
+        "Fill Form"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/cookies-policy",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/cookies-policy",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/cookies-policy",
+      "h1": [
+        "Cookies Policy"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/disclaimer",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/disclaimer",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/disclaimer",
+      "h1": [
+        "DISCLAIMER"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/home-temple-interior-designers",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/home-temple-interior-designers",
+      "title": "Home Temple Designers - Transform Your Space",
+      "desc": "Transform your space with Tilak Stone Arts. Expert home temple interior designers creating serene, beautiful sanctuaries tailored to your spiritual needs.",
+      "canonical": "https://www.tilakstonearts.com/home-temple-interior-designers",
+      "h1": [
+        "TSA Design Hub",
+        "VISIT OUR STORE"
+      ],
+      "h2_count": 5,
+      "h2_sample": [
+        "Be a part of the TSA Design Hub Community",
+        "We Help With:",
+        "Why Collaborate with Tilak Stone Arts India?",
+        "Special Pricing for Members",
+        "Scope of work"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Integrated Solutions for Pooja Rooms",
+        "Exclusive Lookbook Access",
+        "2D Product Configurator",
+        "Be Your Own Designer and Elevate Your Customer Experience with Our 2D Product Configurator",
+        "Need our Media Kit, more information or tailored catalogs ?",
+        "How It works",
+        "Register with Us",
+        "Book a Concept Discovery Session"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/artisans-of-tilak",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/artisans-of-tilak",
+      "title": "Artisans of Tilak: Exquisite Pooja Room Creations and Craftsmanship",
+      "desc": "Explore Tilak Stone Arts for exquisite pooja rooms and marble temples, crafted to perfection. Transform your space into a serene sanctuary with our bespoke designs.",
+      "canonical": "https://www.tilakstonearts.com/about/artisans-of-tilak",
+      "h1": [
+        "VISIT OUR STORE",
+        "Artisans of Tilak"
+      ],
+      "h2_count": 1,
+      "h2_sample": [
+        "HOUSE OF TILAK"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/terms-and-conditions",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/terms-and-conditions",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/terms-and-conditions",
+      "h1": [
+        "Terms And Conditions"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/locations",
+      "h1": [
+        "Indian Locations",
+        "International Locations"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/communal-temple-design",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/communal-temple-design",
+      "title": "Communal Temple Designs - Tilak Stone Arts",
+      "desc": "Explore Communal Temple designs by Tilak Stone Arts. Enhance your space with beautifully crafted marble temples. Contact us now for custom designs and delivery!",
+      "canonical": "https://www.tilakstonearts.com/communal-temple-design",
+      "h1": [
+        "Looking for someone who can build your Communal Temple ?"
+      ],
+      "h2_count": 13,
+      "h2_sample": [
+        "The Art of Creating a Jain Marble Temple for Home: Tradition Meets Elegance",
+        "Why choose Us",
+        "We offer Unparalleled Services",
+        "EXPERIENCE CENTRES",
+        "The TSA Difference",
+        "Lets Connect One on One",
+        "Start With Your Design",
+        "Place The Order",
+        "Production",
+        "Hurrah! Complete payment has been made!"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "TILAK STONE ARTS JAIPUR",
+        "TILAK STONE ARTS DELHI",
+        "How It works"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/team",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/team",
+      "title": "Meet the Talented Team Behind Tilak Stone Arts&#x27; Pooja Room Creations",
+      "desc": "Discover the talented team at Tilak Stone Arts, creating exquisite pooja rooms and marble temples that enhance your spiritual experience with elegance.",
+      "canonical": "https://www.tilakstonearts.com/about/team",
+      "h1": [
+        ""
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/stores",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/stores",
+      "title": "Tilak Stone Arts: Premium Pooja Room Essentials and Decor",
+      "desc": "Explore Tilak Stone Arts for exquisite pooja rooms and marble temples. Our custom designs create serene, luxurious spaces that elevate your spiritual experience.",
+      "canonical": "https://www.tilakstonearts.com/stores",
+      "h1": [
+        "Our Stores"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/marble-pooja-room-designs",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/marble-pooja-room-designs",
+      "title": "Pooja Room Designs - Luxury House Pooja Room Designers",
+      "desc": "Elevate your spiritual space with stunning pooja room background designs. Explore our unique styles and transform it today. Contact us for custom solutions!",
+      "canonical": "https://www.tilakstonearts.com/marble-pooja-room-designs",
+      "h1": [
+        "Lets get Started with  your Dream Pooja Room"
+      ],
+      "h2_count": 13,
+      "h2_sample": [
+        "Pooja Room for Every Budget",
+        "Before you choose us, see where we work",
+        "Inside the workshop where your Pooja Room is made",
+        "Customised Solutions",
+        "From first call to first prayer, in five steps",
+        "All we Need is your Space Dimensions and Pictures",
+        "Explore Our Projects",
+        "EXPERIENCE CENTRES",
+        "Our Clients",
+        "The TSA Difference"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Tell us about your space",
+        "1Cut and carved to your approved drawing",
+        "2Inlay, set piece by piece",
+        "3Gold and colour, painted by hand",
+        "4Fully assembled before dispatch",
+        "Start your Pooja Room with a free consultation",
+        "Tell us about your space",
+        "See your design"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/book-appointment",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/",
+      "title": "Best Marble Temple Manufacturer India - Marble Temple Online",
+      "desc": "As the Best Marble Temple Manufacturer, we craft exquisite Dream Temples, designed to fit every style and budget. Contact us today for custom solutions!",
+      "canonical": "https://www.tilakstonearts.com/",
+      "h1": [
+        "Your Spiritual Connection, Made Simple  – Tilak Stone Arts"
+      ],
+      "h2_count": 14,
+      "h2_sample": [
+        "From first call to first prayer, in five steps",
+        "Before you choose us, see where we work",
+        "Inside the workshop where your Dream Temple is made",
+        "Experience the Future with TSA",
+        "Our Clients",
+        "Explore Our Projects",
+        "2,500+ Happy Families",
+        "2,500+ Happy Families",
+        "EXPERIENCE CENTRES",
+        "TSA Guides"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Tell us about your space",
+        "See your design",
+        "Confirm your order",
+        "Approve your temple",
+        "Delivered and installed",
+        "Tell us about your space",
+        "1Cut and carved to your approved drawing",
+        "2Inlay, set piece by piece"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/jain-temple",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/jain-temple",
+      "title": "Custom Marble Temple for Home - Jain Home Pooja Mandir",
+      "desc": "Explore marble pooja mandir designs and Jain temples for your home. Enhance your space with our stunning craftsmanship. Contact us for a consultation!",
+      "canonical": "https://www.tilakstonearts.com/jain-temple",
+      "h1": [
+        "Get Your Dream Jain TempleDesigned by Experts"
+      ],
+      "h2_count": 10,
+      "h2_sample": [
+        "Types of Designs",
+        "Custom Jain Temple Designs",
+        "Begin Your Journey Toward Divine Perfection",
+        "Explore Our Projects",
+        "Get Inspiration for Your Jain Temple",
+        "Our Customers Say About Our Jain Temple Design",
+        "Our Customers Say About Our Jain Temple Design",
+        "EXPERIENCE CENTRES",
+        "TSA Guides",
+        "Start your Pooja Room Journey Today"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Astha Mangal and Swapan Designs",
+        "Sammed Shikhar Bhav Panels",
+        "Murti Placement",
+        "Detailed Carvings",
+        "Storage",
+        "Our Artisans",
+        "TILAK STONE ARTS JAIPUR",
+        "TILAK STONE ARTS DELHI"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/collaborations-of-tilak",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/collaborations-of-tilak",
+      "title": "Collaborations at Tilak Stone Arts: Elevating Pooja Room Designs",
+      "desc": "Explore exquisite collaborations at Tilak Stone Arts, where we craft luxurious pooja rooms and marble temples tailored to your vision, creating serene sanctuaries.",
+      "canonical": "https://www.tilakstonearts.com/about/collaborations-of-tilak",
+      "h1": [
+        "",
+        "VISIT OUR STORE"
+      ],
+      "h2_count": 1,
+      "h2_sample": [
+        ""
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/our-clients",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/our-clients",
+      "title": "Discover Our Esteemed Clients at Tilak Stone Arts Pooja Rooms",
+      "desc": "Explore Tilak Stone Arts, where we craft exquisite pooja rooms and marble temples tailored to your needs, creating serene and luxurious spiritual spaces.",
+      "canonical": "https://www.tilakstonearts.com/about/our-clients",
+      "h1": [
+        "Our Clients"
+      ],
+      "h2_count": 4,
+      "h2_sample": [
+        "HOUSE OF TILAK",
+        "Our Clients",
+        "WHAT OUR CLIENT SAYS",
+        "WHAT OUR CLIENT SAYS"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/careers-at-tilak",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/careers-at-tilak",
+      "title": "Join Our Team at Tilak Stone Arts - Careers in Pooja Room Design",
+      "desc": "Explore exciting career opportunities at Tilak Stone Arts, where we craft exquisite pooja rooms and marble temples. Join us in creating serene, bespoke spaces.",
+      "canonical": "https://www.tilakstonearts.com/about/careers-at-tilak",
+      "h1": [
+        "Default Heading"
+      ],
+      "h2_count": 3,
+      "h2_sample": [
+        "Job Opportunities",
+        "More than a livelihood",
+        "Join The Team"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "A name that opens doors",
+        "Master your craft",
+        "Work of consequence",
+        "Real growth",
+        "Recognition",
+        "A culture of learning",
+        "Salary Information"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/corporate-policy",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/corporate-policy",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/corporate-policy",
+      "h1": [
+        "About Us"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/about/us",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/about/us",
+      "title": "Discover Tilak Stone Arts: Your Premier Pooja Room Destination",
+      "desc": "Explore Tilak Stone Arts, your premier source for exquisite pooja rooms and marble temples, expertly crafted to create serene and personalized spiritual spaces.",
+      "canonical": "https://www.tilakstonearts.com/about/us",
+      "h1": [],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/faq",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/faq",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/faq",
+      "h1": [
+        "requently Asked Questions"
+      ],
+      "h2_count": 1,
+      "h2_sample": [
+        "Ask Me Anything"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/contact-us",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/contact-us",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/contact-us",
+      "h1": [
+        "Get in Touch"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Email",
+        "Phone",
+        "Location",
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/testimonials",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/testimonials",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/testimonials",
+      "h1": [],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/international-order-journey",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/international-order-journey",
+      "title": "TSA International Delivery Matrix",
+      "desc": "A complete guide to your international stone temple order — every stage, every step, transparently our production to your home.",
+      "canonical": "https://www.tilakstonearts.com/international-order-journey",
+      "h1": [
+        "From inquiry toyour doorstep"
+      ],
+      "h2_count": 1,
+      "h2_sample": [
+        "Sales &amp; Quotation"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/delhi",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/delhi",
+      "title": "Exclusive Marble Temples in Delhi - Tilak Stone Arts",
+      "desc": "Looking for a stone temple for your home in Delhi? Discover fine crafted mandirs to elevate your spiritual space, &amp; bring serenity to your home? Explore now!",
+      "canonical": "https://www.tilakstonearts.com/locations/delhi",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in delhi"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in delhi",
+        "Explore our Pooja Room Projects in delhi",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across delhi"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in delhi",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/mumbai",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/mumbai",
+      "title": "Marble Temple Manufacturer Mumbai - Premium Marble Temples",
+      "desc": "Looking for modern marble temples in Mumbai? Tilak Stone Arts offers custom designs and premium marble temples in Mumbai. Contact us today for a quote!",
+      "canonical": "https://www.tilakstonearts.com/locations/mumbai",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in mumbai"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in mumbai",
+        "Explore our Pooja Room Projects in mumbai",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across mumbai"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in mumbai",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/ahmedabad",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/ahmedabad",
+      "title": "Marble Mandir Manufacturer in Ahmedabad - Tilak Stone Arts",
+      "desc": "Looking for custom marble temples in Ahmedabad? Transform your space with our handcrafted temples. Ready to elevate your home? Explore now!",
+      "canonical": "https://www.tilakstonearts.com/locations/ahmedabad",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in ahmedabad"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in ahmedabad",
+        "Explore our Pooja Room Projects in ahmedabad",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across ahmedabad"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in ahmedabad",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/chennai",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/chennai",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/locations/chennai",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in chennai"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in chennai",
+        "Explore our Pooja Room Projects in chennai",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across chennai"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in chennai",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/kolkata",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/kolkata",
+      "title": "Marble Temple Manufacturers in Kolkata - Tilak Stone Arts",
+      "desc": "Looking for premium handcrafted home marble temples in Kolkata? Ready to elevate your spiritual sanctuary? Explore our collection now!",
+      "canonical": "https://www.tilakstonearts.com/locations/kolkata",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in kolkata"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in kolkata",
+        "Explore our Pooja Room Projects in kolkata",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across kolkata"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in kolkata",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/locations/ranchi",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/locations/ranchi",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/locations/ranchi",
+      "h1": [
+        "Premium Pooja Rooms and Marble Temple Designers in ranchi"
+      ],
+      "h2_count": 7,
+      "h2_sample": [
+        "We take care of everything - from Design to Installation",
+        "Design Your Pooja Room in 5 Easy Steps",
+        "Our range of Dream Temples in ranchi",
+        "Explore our Pooja Room Projects in ranchi",
+        "How about Customer Review",
+        "How about Customer Review",
+        "Divine Pooja Rooms built across ranchi"
+      ],
+      "h3_sample": [
+        "Locations",
+        "Interests",
+        "Breathtaking Pooja Room Design and Construction Services in ranchi",
+        "We Design",
+        "We Create",
+        "We Install",
+        "Design your Pooja Room in 5 Easy Steps",
+        "Lets connected one on one",
+        "Start With your Design",
+        "Place The Order"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": true,
+      "has_recaptcha": true,
+      "has_typeform": true
+    },
+    {
+      "path": "/PrivacyPolicy",
+      "status": 200,
+      "final_url": "https://www.tilakstonearts.com/privacy-policy",
+      "title": "Tilak Stone Arts - The Ultimate Pooja Room Destination",
+      "desc": "Discover the ultimate destination for luxurious pooja rooms and marble temples at Tilak Stone Arts. We specialize in creating bespoke, serene spaces that blend spiritual elegance with modern design. Elevate your home with a sacred space that reflects peace, beauty, and timeless craftsmanship. Explore our exquisite collections today!",
+      "canonical": "https://www.tilakstonearts.com/privacy-policy",
+      "h1": [
+        "Privacy Policy"
+      ],
+      "h2_count": 0,
+      "h2_sample": [],
+      "h3_sample": [
+        "Locations",
+        "Interests"
+      ],
+      "schemas": [
+        "Organization",
+        "Product",
+        "Store",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "has_tel": true,
+      "has_mailto": true,
+      "has_wa": false,
+      "has_form": false,
+      "has_recaptcha": true,
+      "has_typeform": true
+    }
+  ],
+  "css_urls": [
+    "https://www.tilakstonearts.com/_next/static/chunks/08e3anaw02kib.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/08j7-8jgayd21.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0_m7_2v32ppp0.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0dapf1ph7jd2c.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0ixp-xd9h3de1.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0j2hqgtq08zlq.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0l6q7gf_28crh.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0nkmxsv2og5hc.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/0vy8we09m3err.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/10rwm6far5bt7.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1337e5rt353-3.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/15juvghgp6b0p.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/15rud1c-rq_61.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/18jpw-6beqwdi.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1b7fwsx45di2w.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1bfmh5-29-tkf.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1c3qd9m0p77dy.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1d9p09n19ga4e.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1hbijhnc-8e7b.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1i6ioyg56ckpo.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1ngw72hopib9d.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1q3itmbhpx6p9.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1rukuxzoyyhvy.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1s29zylxog-o8.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1th65hfu5r8u4.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/1tlf9jb4grfqq.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/2h1hk0qo3jgil.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/2n4lqoyvxv6z9.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/2nlku1vwkb0kv.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/31_aznh897f1g.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/359nphrl6a0hh.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/37kamgskw9hri.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/38g9da5--hvv5.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/39rb-hy-aqllh.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/3mzjtvlj6-sns.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/3ol75efd6oyxi.css",
+    "https://www.tilakstonearts.com/_next/static/chunks/44t0214lwly3s.css"
+  ]
+}

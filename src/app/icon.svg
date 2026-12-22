@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="mmGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c158" />
+      <stop offset="50%" stop-color="#b8860b" />
+      <stop offset="100%" stop-color="#8f6505" />
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="108" height="108" rx="14" fill="#1a1714" stroke="url(#mmGold)" stroke-width="2" />
+  <rect x="14" y="14" width="92" height="92" rx="10" fill="none" stroke="#b8860b" stroke-opacity="0.35" stroke-width="1" />
+  <path d="M30 92 V54 C30 35 45 24 60 20 C75 24 90 35 90 54 V92" fill="none" stroke="url(#mmGold)" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M40 92 V58 C40 45 49 37 60 33 C71 37 80 45 80 58 V92" fill="none" stroke="url(#mmGold)" stroke-opacity="0.65" stroke-width="1.4" />
+  <path d="M64 46 A10 10 0 1 0 64 64 A8 8 0 1 1 64 46 Z" fill="url(#mmGold)" />
+  <polygon points="68,48 70,52 74,52 71,55 72,59 68,57 64,59 65,55 62,52 66,52" fill="#fffbf0" />
+  <line x1="24" y1="92" x2="96" y2="92" stroke="url(#mmGold)" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="32" y1="98" x2="88" y2="98" stroke="url(#mmGold)" stroke-opacity="0.6" stroke-width="1.5" stroke-linecap="round" />
+</svg>

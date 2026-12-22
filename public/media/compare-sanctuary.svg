@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Finished carved white marble sanctuary elevation after installation">
+  <defs>
+    <radialGradient id="afterGlow" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#fff4d6" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#221c15" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="#1e1812" />
+  <rect width="1200" height="800" fill="url(#afterGlow)" />
+  <polygon points="120,800 260,640 940,640 1080,800" fill="#3a3024" stroke="#b8860b" stroke-opacity="0.5" />
+  <rect x="260" y="140" width="680" height="500" fill="#fffdf7" stroke="#b8860b" stroke-width="3" />
+  <path d="M350 640 V310 C350 220 460 175 600 175 C740 175 850 220 850 310 V640 Z" fill="#fff7e2" stroke="#b8860b" stroke-width="2.5" />
+  <rect x="285" y="160" width="42" height="480" fill="#f3ead5" stroke="#b8860b" />
+  <rect x="873" y="160" width="42" height="480" fill="#f3ead5" stroke="#b8860b" />
+  <circle cx="600" cy="365" r="88" fill="#f7e8c2" stroke="#b8860b" stroke-width="2" />
+  <rect x="440" y="540" width="320" height="100" fill="#faf3e3" stroke="#b8860b" stroke-width="2" />
+  <text x="600" y="82" text-anchor="middle" fill="#f2d675" font-family="sans-serif" font-size="22" letter-spacing="3">FINISHED MARBLE SANCTUARY (AFTER)</text>
+</svg>

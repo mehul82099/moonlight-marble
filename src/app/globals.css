@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+:root {
+  --mm-gold: #b8860b;
+  --mm-gold-accessible: #8f6505;
+  --mm-gold-hover: #755204;
+  --mm-gold-soft: #b08c47;
+  --mm-ivory: #fffbf0;
+  --mm-ivory-warm: #fbf7ee;
+  --mm-sand: #fff2d9;
+  --mm-sand-card: #f1e9d8;
+  --mm-border-warm: #e8dcc2;
+  --mm-border-light: #e0e0e0;
+  --mm-ink: #1a1714;
+  --mm-ink-deep: #181818;
+  --mm-body: #4a443c;
+  --mm-footer-bg: #090807;
+  --mm-footer-muted: #d4d0c8;
+  --mm-ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+  -webkit-tap-highlight-color: rgba(184, 134, 11, 0.16);
+}
+
+body {
+  font-family: var(--font-jost), "Futura PT", Futura, -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--mm-ink);
+  background-color: #ffffff;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
+  }
+}
+
+/* Keyboard accessibility & focus ring */
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 2px solid var(--mm-gold-accessible);
+  outline-offset: 2px;
+}
+
+/* Tactile micro-interaction button system matching reference */
+.mm-btn-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--mm-gold-accessible);
+  background-color: var(--mm-gold-accessible);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--mm-ease-out),
+    background-color 180ms var(--mm-ease-out),
+    border-color 180ms var(--mm-ease-out),
+    box-shadow 180ms var(--mm-ease-out);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08), 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.mm-btn-gold:hover {
+  background-color: var(--mm-gold-hover);
+  border-color: var(--mm-gold-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(184, 134, 11, 0.28), 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.mm-btn-gold:active {
+  transform: scale(0.97);
+}
+
+.mm-btn-dark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--mm-ink-deep);
+  background-color: var(--mm-ink-deep);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--mm-ease-out),
+    background-color 180ms var(--mm-ease-out),
+    border-color 180ms var(--mm-ease-out),
+    box-shadow 180ms var(--mm-ease-out);
+}
+
+.mm-btn-dark:hover {
+  background-color: var(--mm-gold-accessible);
+  border-color: var(--mm-gold-accessible);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(184, 134, 11, 0.28);
+}
+
+.mm-btn-dark:active {
+  transform: scale(0.97);
+}
+
+.mm-btn-outline-gold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 1.35rem;
+  border-radius: 6px;
+  border: 1.5px solid var(--mm-gold-accessible);
+  background-color: transparent;
+  color: var(--mm-gold-accessible);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition:
+    transform 180ms var(--mm-ease-out),
+    background-color 180ms var(--mm-ease-out),
+    color 180ms var(--mm-ease-out),
+    box-shadow 180ms var(--mm-ease-out);
+}
+
+.mm-btn-outline-gold:hover {
+  background-color: var(--mm-gold-accessible);
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(184, 134, 11, 0.2);
+}
+
+.mm-btn-outline-gold:active {
+  transform: scale(0.97);
+}
+
+/* Vertical writing mode for sticky right utility tabs */
+.mm-vertical-label {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+/* Hide horizontal scrollbar on mobile snap tracks while keeping touch scroll */
+.mm-snap-scroll {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.mm-snap-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.mm-heading-balance {
+  text-wrap: balance;
+}
+
+/* Honor reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

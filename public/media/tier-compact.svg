@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000" role="img" aria-label="Compact wall-integrated marble home temple concept">
+  <defs>
+    <linearGradient id="cBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7f2e7" />
+      <stop offset="100%" stop-color="#e9dec7" />
+    </linearGradient>
+    <linearGradient id="cGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d4af37" />
+      <stop offset="100%" stop-color="#8f6505" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#cBg)" />
+  <rect x="64" y="64" width="672" height="872" rx="8" fill="#fffdf8" stroke="#d8c8a5" stroke-width="2" />
+  <path d="M190 780 V360 C190 245 285 180 400 180 C515 180 610 245 610 360 V780 Z" fill="#fff8eb" stroke="url(#cGold)" stroke-width="3" />
+  <path d="M235 780 V385 C235 290 310 235 400 235 C490 235 565 290 565 385 V780 Z" fill="#ffffff" stroke="#b8860b" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="400" cy="435" r="78" fill="#fbf2dc" stroke="url(#cGold)" stroke-width="2" />
+  <rect x="160" y="760" width="480" height="110" rx="4" fill="#f5ede0" stroke="url(#cGold)" stroke-width="2" />
+  <line x1="400" y1="760" x2="400" y2="870" stroke="#d5c4a1" stroke-width="2" />
+  <rect x="210" y="790" width="140" height="50" rx="2" fill="#fffdf9" stroke="#c8b489" />
+  <rect x="450" y="790" width="140" height="50" rx="2" fill="#fffdf9" stroke="#c8b489" />
+</svg>
