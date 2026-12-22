@@ -14,7 +14,7 @@ export interface VerifiedClaim<T> {
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
-  "http://localhost:3000";
+  "https://mehul82099.github.io/moonlight-marble";
 
 // Published by the business itself: repeated as the contact number at the end of
 // nearly every caption on @moonlightstarmarblehub.

@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
-import { brandConfig } from "@/data/brand";
 
-export const dynamic = "force-dynamic";
+export const dynamic = "force-static";
+import { brandConfig } from "@/data/brand";
 
 export default function robots(): MetadataRoute.Robots {
   const baseUrl =

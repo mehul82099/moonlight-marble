@@ -24,3 +24,27 @@ npm run start
 ```
 
 See [docs/16-setup-content-management-and-deployment.md](docs/16-setup-content-management-and-deployment.md) for environment variables and [docs/11-missing-information-and-client-approval-checklist.md](docs/11-missing-information-and-client-approval-checklist.md) for items requiring client confirmation prior to live launch.
+
+## Live deployment (GitHub Pages)
+
+The site is served statically from GitHub Pages:
+
+**https://mehul82099.github.io/moonlight-marble/**
+
+`.github/workflows/pages.yml` builds a static export on every push to `main` and publishes it. It is not served from, hosted on, or connected to any other product or domain.
+
+```bash
+# reproduce the Pages build locally
+NEXT_STATIC_EXPORT=1 \
+NEXT_BASE_PATH=/moonlight-marble \
+SITE_URL=https://mehul82099.github.io/moonlight-marble \
+NEXT_PUBLIC_SITE_URL=https://mehul82099.github.io/moonlight-marble \
+npm run build     # writes ./out
+```
+
+Notes:
+
+- `output: "export"` needs the `NEXT_BASE_PATH` base path, because a Pages project site lives under `/<repo>`. Every hand-written `/media/...` path goes through `src/lib/asset.ts`, which applies that prefix idempotently.
+- **The consultation form has no server on Pages.** It hands the completed enquiry to WhatsApp (`wa.me`, every field prefilled) so the visitor sends it themselves and nothing is dropped. To deliver enquiries by email instead, set `NEXT_PUBLIC_ENQUIRY_ENDPOINT` to a form relay (Formspree, Web3Forms, FormSubmit, Basin) at build time; the component POSTs the JSON payload there.
+- The previous server-side delivery path (Gmail SMTP / Resend / webhook, Zod validation, rate limiting) is kept at `server/enquiries-route.ts` and `src/lib/enquiry-delivery.ts` for any future server deployment. It is not part of the Pages build.
+- `Dockerfile` is unused by the Pages deployment.

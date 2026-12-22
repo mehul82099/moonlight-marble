@@ -22,8 +22,50 @@ interface FieldErrors {
  * Matches reference `.R6yNWG_formarea` + `.FZozeW_formScroll`:
  * Split photo + warm sand `#fff2d9` card, Domestic/International toggle,
  * 2-step circular SVG progress (`1/2` -> `2/2`), trust checks, real Zod validation,
- * and genuine `POST /api/enquiries` delivery (never simulates fake success).
+ * Submission never simulates fake success:
+ *  - if NEXT_PUBLIC_ENQUIRY_ENDPOINT is set (a form relay such as Formspree or
+ *    Web3Forms), the enquiry is POSTed there;
+ *  - otherwise the site is fully static (GitHub Pages) and the enquiry is handed
+ *    to WhatsApp with every field prefilled, so the visitor sends it themselves
+ *    and nothing is silently dropped.
  */
+
+/** Optional form-relay endpoint; empty on the static GitHub Pages build. */
+const ENQUIRY_ENDPOINT = process.env.NEXT_PUBLIC_ENQUIRY_ENDPOINT?.trim() || "";
+const WHATSAPP_DIGITS = brandConfig.contact.whatsappDigits || "";
+
+interface EnquiryPayload {
+  region: "domestic" | "international";
+  fullName: string;
+  email: string;
+  phone: string;
+  cityOrPostal: string;
+  customerRole: "homeowner" | "designer";
+  preferredConfiguration: string;
+  spaceDimensions: string;
+  notes: string;
+  pageUrl: string;
+  website: string;
+}
+
+function buildWhatsappUrl(payload: EnquiryPayload): string {
+  const lines = [
+    `New temple consultation enquiry (${payload.region === "domestic" ? "India" : "International"})`,
+    `Name: ${payload.fullName}`,
+    `Phone / WhatsApp: ${payload.phone}`,
+  ];
+  if (payload.email) lines.push(`Email: ${payload.email}`);
+  lines.push(`Location: ${payload.cityOrPostal}`);
+  lines.push(
+    `Enquiring as: ${payload.customerRole === "designer" ? "interior designer / architect" : "homeowner"}`,
+  );
+  if (payload.preferredConfiguration)
+    lines.push(`Preferred configuration: ${payload.preferredConfiguration}`);
+  if (payload.spaceDimensions) lines.push(`Space (W x D x H): ${payload.spaceDimensions}`);
+  if (payload.notes) lines.push(`Notes: ${payload.notes}`);
+  lines.push("", `Sent from ${payload.pageUrl || "the website"}`);
+  return `https://wa.me/${WHATSAPP_DIGITS}?text=${encodeURIComponent(lines.join("\n"))}`;
+}
 export function ConsultationForm({
   initialConfiguration = "",
   compact = false,
@@ -51,6 +93,7 @@ export function ConsultationForm({
     text: string;
     referenceId?: string;
   } | null>(null);
+  const [handoffUrl, setHandoffUrl] = useState<string | null>(null);
 
   const preferredConfiguration =
     editedConfig && editedConfig.base === initialConfiguration
@@ -106,53 +149,57 @@ export function ConsultationForm({
     }
 
     setSubmitting(true);
+    setHandoffUrl(null);
     try {
-      const response = await fetch("/api/enquiries", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          region,
-          fullName: fullName.trim(),
-          email: email.trim(),
-          phone: phone.trim(),
-          cityOrPostal: cityOrPostal.trim(),
-          customerRole,
-          preferredConfiguration: preferredConfiguration.trim(),
-          spaceDimensions: spaceDimensions.trim(),
-          notes: notes.trim(),
-          pageUrl: typeof window !== "undefined" ? window.location.href : "",
-          website: honeypot,
-        }),
-      });
-
-      const payload = (await response.json()) as {
-        ok: boolean;
-        message?: string;
-        referenceId?: string;
-        fieldErrors?: FieldErrors;
+      const payload: EnquiryPayload = {
+        region,
+        fullName: fullName.trim(),
+        email: email.trim(),
+        phone: phone.trim(),
+        cityOrPostal: cityOrPostal.trim(),
+        customerRole,
+        preferredConfiguration: preferredConfiguration.trim(),
+        spaceDimensions: spaceDimensions.trim(),
+        notes: notes.trim(),
+        pageUrl: typeof window !== "undefined" ? window.location.href : "",
+        website: honeypot,
       };
 
-      if (!response.ok || !payload.ok) {
-        if (payload.fieldErrors) {
-          setFieldErrors(payload.fieldErrors);
-          setStep(1);
-        }
+      // Honeypot: acknowledge quietly, send nothing.
+      if (payload.website.trim().length > 0) {
         setStatusMessage({
-          type: "error",
-          text:
-            payload.message ||
-            "Your enquiry could not be delivered automatically right now. Please message @moonlightstarmarblehub directly on Instagram.",
+          type: "success",
+          text: "Thank you. Your enquiry has been prepared for the studio.",
         });
         return;
       }
 
-      setStatusMessage({
-        type: "success",
-        text:
-          payload.message ||
-          "Thank you. Your custom marble temple enquiry has been sent to our team.",
-        referenceId: payload.referenceId,
-      });
+      if (ENQUIRY_ENDPOINT) {
+        const response = await fetch(ENQUIRY_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", Accept: "application/json" },
+          body: JSON.stringify(payload),
+        });
+        if (!response.ok) {
+          setStatusMessage({
+            type: "error",
+            text: `Your enquiry could not be sent right now (error ${response.status}). Please message ${brandConfig.handle} on Instagram or WhatsApp instead.`,
+          });
+          return;
+        }
+        setStatusMessage({
+          type: "success",
+          text: "Thank you. Your custom marble temple enquiry has been sent to the studio.",
+        });
+      } else {
+        const url = buildWhatsappUrl(payload);
+        setHandoffUrl(url);
+        window.open(url, "_blank", "noopener,noreferrer");
+        setStatusMessage({
+          type: "success",
+          text: `Your enquiry is ready in WhatsApp. Tap Send there to reach ${brandConfig.name} on ${brandConfig.contact.whatsappDisplay ?? "WhatsApp"}. If it did not open, use the link below.`,
+        });
+      }
       setFullName("");
       setEmail("");
       setPhone(region === "domestic" ? "+91 " : "+");
@@ -337,6 +384,16 @@ export function ConsultationForm({
                     <p className="text-xs font-medium">
                       Reference ID: {statusMessage.referenceId}
                     </p>
+                  )}
+                  {handoffUrl && (
+                    <a
+                      href={handoffUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-[0.06em] text-[#8f6505] underline"
+                    >
+                      <span>Open WhatsApp with this enquiry</span>
+                    </a>
                   )}
                   {statusMessage.type === "error" && (
                     <a
