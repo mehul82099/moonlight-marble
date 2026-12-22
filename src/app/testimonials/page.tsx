@@ -5,6 +5,7 @@ import { TestimonialSection } from "@/components/sections/TestimonialSection";
 import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Client Testimonials & Stories",
@@ -27,7 +28,7 @@ export default function TestimonialsPage() {
         eyebrow="Homeowner & Designer Feedback"
         heading="Client Sanctuary Stories"
         subheading="Verified project testimonials published only with direct customer review confirmation and consent."
-        image="/media/photos/DIUdvpgzVFO-800.webp"
+        image={asset(asset("/media/photos/DIUdvpgzVFO-800.webp"))}
         imageAlt="Custom pillared marble home temple elevation"
         primaryCtaLabel="Start Your Consultation"
         primaryCtaHref="#enquire"

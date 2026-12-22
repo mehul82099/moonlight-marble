@@ -8,6 +8,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { brandConfig } from "@/data/brand";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Worldwide Marble Temple Enquiries & Dispatch Planning",
@@ -51,7 +52,7 @@ export default function InternationalPage() {
         eyebrow="Global Consultation & Crating Inquiries"
         heading="Worldwide Marble Temple Planning"
         subheading={`Start with a custom 3D architectural layout designed around your residence, with shipping and crating terms confirmed per destination by ${brandConfig.name}.`}
-        image="/media/photos/DRZkHgnEiVv-800.webp"
+        image={asset(asset("/media/photos/DRZkHgnEiVv-800.webp"))}
         imageAlt="Protective modular crating concept for custom marble temple dispatch"
         primaryCtaLabel="Request International Quote"
         primaryCtaHref="#enquire"

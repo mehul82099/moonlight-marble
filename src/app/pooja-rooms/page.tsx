@@ -8,6 +8,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { POOJA_ROOM_TIERS } from "@/data/catalog";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Bespoke Marble Pooja Room Designs",
@@ -30,7 +31,7 @@ export default function PoojaRoomsPage() {
         eyebrow="Dedicated Sanctuary Architecture"
         heading="Bespoke Marble Pooja Rooms"
         subheading="Full-wall panels, lattice screens, and integrated storage coordinated harmoniously with your home interiors."
-        image="/media/photos/DR9marQEseb-800.webp"
+        image={asset(asset("/media/photos/DR9marQEseb-800.webp"))}
         imageAlt="Dedicated marble pooja room sanctuary elevation"
         primaryCtaLabel="Plan Your Pooja Room"
         primaryCtaHref="#enquire"

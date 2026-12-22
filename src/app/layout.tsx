@@ -6,6 +6,7 @@ import { SiteHeader } from "@/components/layout/SiteHeader";
 import { SiteFooter } from "@/components/layout/SiteFooter";
 import { StickyUtilityRail } from "@/components/layout/StickyUtilityRail";
 import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/seo/JsonLd";
+import { asset } from "@/lib/asset";
 
 const jost = Jost({
   subsets: ["latin"],
@@ -40,7 +41,7 @@ export const metadata: Metadata = {
     url: brandConfig.siteUrl,
     images: [
       {
-        url: "/media/photos/hero-1920.webp",
+        url: asset("/media/photos/hero-1920.webp"),
         width: 1920,
         height: 1080,
         alt: `${brandConfig.name} Carved white marble temple`,

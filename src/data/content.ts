@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export interface ProcessStepItem {
   step: number;
   title: string;
@@ -70,7 +71,7 @@ export const FOUR_CRAFTING_STAGES: CraftingStage[] = [
     title: "Measured Working Drawings",
     body: "Every project begins from your verified wall width, depth, and ceiling clearance so columns, archways, and base storage fit cleanly into the room.",
     takeaway: "Proportioned to your room before cutting starts.",
-    image: "/media/photos/DX10cmlSZUY-800.webp",
+    image: asset("/media/photos/DX10cmlSZUY-800.webp"),
     alt: "Architectural elevation drafting sheet showing proportional guidelines",
   },
   {
@@ -78,7 +79,7 @@ export const FOUR_CRAFTING_STAGES: CraftingStage[] = [
     title: "Carved Archwork & Lattice Panels",
     body: "Fluted pillars, cusped arches, and side jali panels are articulated to balance visual lightness with architectural stability.",
     takeaway: "Consistent carving depth and clean edge geometry.",
-    image: "/media/photos/DQmDZmIks0R-800.webp",
+    image: asset("/media/photos/DQmDZmIks0R-800.webp"),
     alt: "Carved marble arch and lattice geometry studio elevation",
   },
   {
@@ -86,7 +87,7 @@ export const FOUR_CRAFTING_STAGES: CraftingStage[] = [
     title: "Detailing & Surface Finishing",
     body: "Inlay borders, pedestal trims, and subtle metallic accents are aligned carefully against the approved 3D elevation.",
     takeaway: "Cohesive finish across every visible plane.",
-    image: "/media/photos/DIUdvpgzVFO-800.webp",
+    image: asset("/media/photos/DIUdvpgzVFO-800.webp"),
     alt: "Marble temple pillar and halo detailing concept",
   },
   {
@@ -94,7 +95,7 @@ export const FOUR_CRAFTING_STAGES: CraftingStage[] = [
     title: "Dry-Fit Inspection & Crating",
     body: "Modular sections are checked for alignment and packaged in numbered protective sections for smooth installation at destination.",
     takeaway: "Verified alignment prior to leaving the studio.",
-    image: "/media/photos/DRZkHgnEiVv-800.webp",
+    image: asset("/media/photos/DRZkHgnEiVv-800.webp"),
     alt: "Numbered modular crating illustration for safe marble dispatch",
   },
 ];
@@ -161,7 +162,7 @@ export const PLANNING_GUIDES: PlanningGuide[] = [
     excerpt:
       "A quick checklist covering width, depth clearance, skirting offsets, and concealed power points for warm temple lighting.",
     readTime: "Guide · Dimensions",
-    image: "/media/compare-blueprint.svg",
+    image: asset("/media/compare-blueprint.svg"),
     alt: "Measured wall alcove diagram for marble temple placement",
     href: "/how-it-works",
   },
@@ -171,7 +172,7 @@ export const PLANNING_GUIDES: PlanningGuide[] = [
     excerpt:
       "How proportions, deity seating tiers, and lower storage cabinetry come together visually before stone carving starts.",
     readTime: "Guide · 3D Design",
-    image: "/media/photos/DX10cmlSZUY-800.webp",
+    image: asset("/media/photos/DX10cmlSZUY-800.webp"),
     alt: "2D and 3D marble temple planning elevation",
     href: "/for-designers",
   },
@@ -181,7 +182,7 @@ export const PLANNING_GUIDES: PlanningGuide[] = [
     excerpt:
       "Key doorway, elevator, and floor-protection checks that make temple uncrating and assembly smooth anywhere.",
     readTime: "Guide · Dispatch",
-    image: "/media/photos/DRZkHgnEiVv-800.webp",
+    image: asset("/media/photos/DRZkHgnEiVv-800.webp"),
     alt: "Protective modular marble temple crating concept",
     href: "/international",
   },

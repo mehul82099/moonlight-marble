@@ -5,7 +5,7 @@ import { brandConfig } from "@/data/brand";
 import { getGallery } from "@/lib/gallery";
 
 export const metadata: Metadata = {
-  title: `${brandConfig.name} | Luxury Marble Temples & Custom 3D Sanctuary Design`,
+  title: `${brandConfig.name} | Website Preview`,
   description:
     "Explore luxury marble temples, dedicated pooja room layouts, and custom 3D sanctuary design consultations from Moonlight Star Marble Hub.",
   alternates: {

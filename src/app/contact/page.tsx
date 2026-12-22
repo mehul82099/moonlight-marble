@@ -7,6 +7,7 @@ import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { brandConfig } from "@/data/brand";
 import { buildProductWhatsAppUrl } from "@/lib/whatsapp";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Contact & Book Custom 3D Temple Consultation",
@@ -33,7 +34,7 @@ export default function ContactPage() {
         eyebrow={`Connect With ${brandConfig.name}`}
         heading="Start Your Custom Sanctuary Consultation"
         subheading="Share your wall measurements, space photographs, or interior designer brief for a tailored 3D marble temple discussion."
-        image="/media/photos/hero-1920.webp"
+        image={asset(asset("/media/photos/hero-1920.webp"))}
         imageAlt="Moonlight Star Marble Hub consultation overview"
         primaryCtaLabel="Fill Consultation Form"
         primaryCtaHref="#enquire"

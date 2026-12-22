@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export type VerificationStatus =
   | "VERIFIED"
   | "CLIENT-CONFIRMED"
@@ -37,7 +38,7 @@ export const brandConfig = {
   handle: "@moonlightstarmarblehub",
   instagramUrl: "https://www.instagram.com/moonlightstarmarblehub/",
   siteUrl,
-  logoPath: "/media/brand-mark.svg",
+  logoPath: asset("/media/brand-mark.svg"),
   /**
    * Verified text observed in public Instagram meta description;
    * specific numeric/shipping guarantees remain disabled until client sign-off.

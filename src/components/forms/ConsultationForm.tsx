@@ -4,6 +4,7 @@ import React, { useId, useState } from "react";
 import Link from "next/link";
 import { AlertCircle, Check, CheckCircle2, Instagram, Loader2 } from "lucide-react";
 import { brandConfig } from "@/data/brand";
+import { asset } from "@/lib/asset";
 
 interface ConsultationFormProps {
   initialConfiguration?: string;
@@ -188,7 +189,7 @@ export function ConsultationForm({
         {!compact && (
           <div className="hidden lg:block lg:col-span-6 relative min-h-[560px] bg-[#1a1714]">
             <img
-              src="/media/photos/DR9marQEseb-800.webp"
+              src={asset(asset("/media/photos/DR9marQEseb-800.webp"))}
               alt="Custom marble home temple sanctuary illustration"
               width={800}
               height={1000}

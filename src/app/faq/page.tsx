@@ -7,6 +7,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { PLANNING_GUIDES } from "@/data/content";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Planning Guides & Frequently Asked Questions",
@@ -29,7 +30,7 @@ export default function FaqPage() {
         eyebrow="Planning & Consultation Guide"
         heading="Frequently Asked Questions"
         subheading="Everything homeowners and interior designers commonly ask before starting a custom 3D marble temple commission."
-        image="/media/photos/DX10cmlSZUY-800.webp"
+        image={asset(asset("/media/photos/DX10cmlSZUY-800.webp"))}
         imageAlt="Custom marble temple planning and dimension drawing"
         primaryCtaLabel="Ask via Consultation Form"
         primaryCtaHref="#enquire"

@@ -8,6 +8,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { FIVE_STEP_PROCESS } from "@/data/content";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "How Custom 3D Temple Design Works",
@@ -30,7 +31,7 @@ export default function HowItWorksPage() {
         eyebrow="Transparent Consultation Process"
         heading="How Your Custom Marble Temple Works"
         subheading="Five structured stages from sharing room measurements to 3D visualization, crafting updates, and coordinated delivery."
-        image="/media/photos/DX10cmlSZUY-800.webp"
+        image={asset(asset("/media/photos/DX10cmlSZUY-800.webp"))}
         imageAlt="2D and 3D marble temple architectural design process"
         primaryCtaLabel="Start Step 1 Consultation"
         primaryCtaHref="#enquire"

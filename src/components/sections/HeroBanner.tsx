@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import { asset } from "@/lib/asset";
 
 interface HeroBannerProps {
   eyebrow?: string;
@@ -18,7 +19,7 @@ export function HeroBanner({
   eyebrow = "Moonlight Star Marble Hub · @moonlightstarmarblehub",
   heading,
   subheading,
-  image = "/media/photos/hero-1920.webp",
+  image = asset("/media/photos/hero-1920.webp"),
   imageAlt = "Carved white marble temple with gold leaf detailing",
   primaryCtaLabel = "Request Custom 3D Design",
   primaryCtaHref = "/#enquire",

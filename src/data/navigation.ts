@@ -1,3 +1,4 @@
+import { asset } from "@/lib/asset";
 export interface NavVisualItem {
   label: string;
   href: string;
@@ -28,19 +29,19 @@ export const HEADER_NAV: NavItem[] = [
       {
         label: "About Our Studio",
         href: "/about",
-        image: "/media/photos/DQmDZmIks0R-800.webp",
+        image: asset("/media/photos/DQmDZmIks0R-800.webp"),
         alt: "Moonlight Star Marble Hub architectural design overview",
       },
       {
         label: "5-Step Process",
         href: "/how-it-works",
-        image: "/media/photos/DX10cmlSZUY-800.webp",
+        image: asset("/media/photos/DX10cmlSZUY-800.webp"),
         alt: "Custom 3D temple design consultation workflow",
       },
       {
         label: "Consultation & DM",
         href: "/contact",
-        image: "/media/photos/hero-1920.webp",
+        image: asset("/media/photos/hero-1920.webp"),
         alt: "Custom marble sanctuary consultation",
       },
     ],
@@ -56,25 +57,25 @@ export const HEADER_NAV: NavItem[] = [
       {
         label: "Pooja Rooms",
         href: "/pooja-rooms",
-        image: "/media/photos/DR9marQEseb-800.webp",
+        image: asset("/media/photos/DR9marQEseb-800.webp"),
         alt: "Full-room marble pooja sanctuary concept",
       },
       {
         label: "Marble Temples",
         href: "/marble-temples",
-        image: "/media/photos/DIUdvpgzVFO-800.webp",
+        image: asset("/media/photos/DIUdvpgzVFO-800.webp"),
         alt: "Classic fluted-pillar marble temple concept",
       },
       {
         label: "Compact Alcoves",
         href: "/marble-temples#configurations",
-        image: "/media/photos/Dadf5vGyzbB-800.webp",
+        image: asset("/media/photos/Dadf5vGyzbB-800.webp"),
         alt: "Compact apartment wall marble temple concept",
       },
       {
         label: "Custom Sanctuaries",
         href: "/custom-sanctuaries",
-        image: "/media/photos/DQy9aVnEkR8-800.webp",
+        image: asset("/media/photos/DQy9aVnEkR8-800.webp"),
         alt: "Custom 3D architectural marble sanctuary elevation",
       },
     ],
@@ -90,13 +91,13 @@ export const HEADER_NAV: NavItem[] = [
       {
         label: "International Dispatch",
         href: "/international",
-        image: "/media/photos/DRZkHgnEiVv-800.webp",
+        image: asset("/media/photos/DRZkHgnEiVv-800.webp"),
         alt: "Protective modular crating for marble temple dispatch",
       },
       {
         label: "Interior Designers",
         href: "/for-designers",
-        image: "/media/photos/DX10cmlSZUY-800.webp",
+        image: asset("/media/photos/DX10cmlSZUY-800.webp"),
         alt: "2D and 3D design coordination for architects",
       },
     ],

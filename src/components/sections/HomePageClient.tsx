@@ -17,6 +17,7 @@ import { TestimonialSection } from "@/components/sections/TestimonialSection";
 import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { PhotoGallery } from "@/components/sections/PhotoGallery";
 import type { GalleryResult } from "@/lib/views";
+import { asset } from "@/lib/asset";
 
 function subscribeQuery(callback: () => void) {
   window.addEventListener("popstate", callback);
@@ -133,7 +134,7 @@ export function HomePageClient({ gallery }: { gallery: GalleryResult }) {
           <div className="lg:col-span-7">
             <div className="overflow-hidden rounded-lg border border-[#e8dcc2] bg-white shadow-md">
               <img
-                src="/media/photos/DX10cmlSZUY-800.webp"
+                src={asset(asset("/media/photos/DX10cmlSZUY-800.webp"))}
                 alt="Pillared marble temple room with carved arches"
                 width={1200}
                 height={800}
@@ -151,7 +152,7 @@ export function HomePageClient({ gallery }: { gallery: GalleryResult }) {
         className="relative overflow-hidden bg-[#14110e] py-16 px-5 text-white"
       >
         <img
-          src="/media/photos/hero-1920.webp"
+          src={asset(asset("/media/photos/hero-1920.webp"))}
           alt=""
           aria-hidden="true"
           width={1920}

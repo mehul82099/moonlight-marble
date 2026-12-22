@@ -8,6 +8,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { brandConfig } from "@/data/brand";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "For Interior Designers & Architects",
@@ -51,7 +52,7 @@ export default function ForDesignersPage() {
         eyebrow="Trade & Architectural Collaboration"
         heading="Built Alongside Interior Designers & Architects"
         subheading={`Coordinate bespoke 3D marble mandir elevations, electrical lighting cues, and dimensional drawings directly with ${brandConfig.name}.`}
-        image="/media/photos/DX10cmlSZUY-800.webp"
+        image={asset(asset("/media/photos/DX10cmlSZUY-800.webp"))}
         imageAlt="2D and 3D architectural planning drawing for interior designers"
         primaryCtaLabel="Submit Designer Brief"
         primaryCtaHref="#enquire"

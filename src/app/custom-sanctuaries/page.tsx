@@ -8,6 +8,7 @@ import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { Breadcrumbs } from "@/components/layout/Breadcrumbs";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { ALL_CONFIGURATIONS } from "@/data/catalog";
+import { asset } from "@/lib/asset";
 
 export const metadata: Metadata = {
   title: "Custom 3D Architectural Sanctuaries",
@@ -30,7 +31,7 @@ export default function CustomSanctuariesPage() {
         eyebrow="Architectural Commissions"
         heading="Custom 3D Marble Sanctuaries"
         subheading="Commission a bespoke spiritual focal point planned in 3D from floor plinth to shikhar or arch crown."
-        image="/media/photos/DQy9aVnEkR8-800.webp"
+        image={asset(asset("/media/photos/DQy9aVnEkR8-800.webp"))}
         imageAlt="Custom 3D architectural marble sanctuary elevation drawing"
         primaryCtaLabel="Start Custom Commission"
         primaryCtaHref="#enquire"

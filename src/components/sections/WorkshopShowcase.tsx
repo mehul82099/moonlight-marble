@@ -3,22 +3,23 @@
 import React, { useEffect, useState } from "react";
 import Link from "next/link";
 import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
+import { asset } from "@/lib/asset";
 
 const GALLERY_ITEMS = [
   {
-    src: "/media/photos/DQmDZmIks0R-800.webp",
+    src: asset("/media/photos/DQmDZmIks0R-800.webp"),
     alt: "Hand-carved marble pillar detail",
     title: "3D Sanctuary Elevation & Joinery",
     caption: "Every pillar, arch, and inlay border is mapped around your room height before carving.",
   },
   {
-    src: "/media/photos/DIUdvpgzVFO-800.webp",
+    src: asset("/media/photos/DIUdvpgzVFO-800.webp"),
     alt: "White marble mandir with peacock arch and gold Om panel",
     title: "Fluted Pillar & Toran Geometry",
     caption: "Balanced column spacing designed around multi-deity seating and daily worship.",
   },
   {
-    src: "/media/photos/DRZkHgnEiVv-800.webp",
+    src: asset("/media/photos/DRZkHgnEiVv-800.webp"),
     alt: "Carved marble temple installed in a finished room",
     title: "Protective Modular Crating",
     caption: "Numbered sections organized for careful transit and coordinated destination setup.",

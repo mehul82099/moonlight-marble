@@ -2,6 +2,7 @@
 
 import React, { useRef, useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
+import { asset } from "@/lib/asset";
 
 /**
  * Matches reference `.WZXCWq_compare_section`:
@@ -81,7 +82,7 @@ export function BeforeAfterCompare() {
           >
             {/* Base layer (Right / After) */}
             <img
-              src="/media/photos/DSSad4vks-V-574.webp"
+              src={asset(asset("/media/photos/DSSad4vks-V-574.webp"))}
               alt="Finished bespoke carved marble sanctuary elevation"
               width={1200}
               height={800}
@@ -98,7 +99,7 @@ export function BeforeAfterCompare() {
               }}
             >
               <img
-                src="/media/compare-blueprint.svg"
+                src={asset(asset("/media/compare-blueprint.svg"))}
                 alt=""
                 width={1200}
                 height={800}
