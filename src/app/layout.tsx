@@ -23,20 +23,20 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   metadataBase: new URL(brandConfig.siteUrl),
   title: {
-    default: `${brandConfig.name} | Luxury Marble Temples & Custom 3D Sanctuary Design`,
+    default: `${brandConfig.name} | Website Preview - Luxury Marble Temples`,
     template: `%s | ${brandConfig.name}`,
   },
   description:
-    "Explore bespoke luxury marble temples, home pooja rooms, and custom 3D sanctuary design consultations with Moonlight Star Marble Hub (@moonlightstarmarblehub).",
+    "Preview website prepared for Moonlight Star Marble Hub (@moonlightstarmarblehub): bespoke marble temples, pooja rooms and custom 3D sanctuary design. An unofficial preview build, not an official site.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     siteName: brandConfig.name,
-    title: `${brandConfig.name} | Luxury Marble Temples & Custom 3D Sanctuary Design`,
+    title: `${brandConfig.name} | Website Preview`,
     description:
-      "Bespoke luxury marble temples and custom 3D sanctuary design consultations from Moonlight Star Marble Hub.",
+      "Unofficial preview build prepared for Moonlight Star Marble Hub. Bespoke marble temples and pooja rooms.",
     url: brandConfig.siteUrl,
     images: [
       {
@@ -73,6 +73,9 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
+        <div className="w-full bg-[#1a1714] px-4 py-2 text-center text-[11px] font-medium uppercase tracking-[0.14em] text-[#f2d675]">
+          Preview build prepared for {brandConfig.name} · unofficial, not affiliated
+        </div>
         <SiteHeader />
         <StickyUtilityRail />
         <main id="main-content" className="flex-1">
