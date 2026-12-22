@@ -48,3 +48,18 @@ Notes:
 - **The consultation form has no server on Pages.** It hands the completed enquiry to WhatsApp (`wa.me`, every field prefilled) so the visitor sends it themselves and nothing is dropped. To deliver enquiries by email instead, set `NEXT_PUBLIC_ENQUIRY_ENDPOINT` to a form relay (Formspree, Web3Forms, FormSubmit, Basin) at build time; the component POSTs the JSON payload there.
 - The previous server-side delivery path (Gmail SMTP / Resend / webhook, Zod validation, rate limiting) is kept at `server/enquiries-route.ts` and `src/lib/enquiry-delivery.ts` for any future server deployment. It is not part of the Pages build.
 - `Dockerfile` is unused by the Pages deployment.
+
+## Gallery order and the view counts
+
+The gallery is ordered by Instagram view count, highest first, from `content/instagram-viewcounts.json` (37 captured posts: 33 with a count, 4 with none; photos with no count keep manifest order at the end). `src/lib/gallery.ts` reads that file at build time, so committing a new version re-orders the live site on the next deploy. Nothing in the app calls Instagram at runtime.
+
+**This is a snapshot, not a live number, and there is no automated refresh.** An unauthenticated request for a post page gets Instagram's login wall, so a scheduled job cannot read counts. Checked from a hosted GitHub Actions runner: `https://www.instagram.com/reel/<code>/` returns 200 with the login screen and no view count, `.../embed/captioned/` the same, and the public oEmbed endpoints return author, caption and thumbnail but no count at all. Reading counts needs either a signed-in session (the account's own browser, where automated daily use risks the account) or the Instagram Graph API with an approved app and access token. Neither is set up, and neither should be added without the account owner's decision.
+
+To refresh by hand:
+
+1. Capture the current counts for the posts listed in `src/data/photos.ts`.
+2. Update `content/instagram-viewcounts.json`: `{ "shortcode", "url", "views", "type" }`, descending by `views`, `"views": null` for posts that show none.
+3. `npm run check:views` — fails on a wrong order, a duplicate shortcode, or a bad field.
+4. Commit and push to `main`; the Pages workflow rebuilds and the new order is live.
+
+After 45 days without a refresh the gallery reports itself stale (`getGallery().stale`).

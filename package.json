@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "verify": "node scripts/verify-site.mjs"
+    "verify": "node scripts/verify-site.mjs",
+    "check:views": "node scripts/check-viewcounts.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.562.0",
