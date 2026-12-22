@@ -70,6 +70,10 @@ export function SiteHeader() {
           : "bg-gradient-to-b from-black/75 via-black/40 to-transparent text-white"
       }`}
     >
+      {/* Preview notice: lives inside the fixed header so the header cannot cover it. */}
+      <div className="w-full bg-[#1a1714] px-4 py-2 text-center text-[11px] font-medium uppercase tracking-[0.14em] text-[#f2d675]">
+        Preview build prepared for {brandConfig.name} · unofficial, not affiliated
+      </div>
       <div className="mx-auto max-w-[1380px] px-4 lg:px-8">
         {/* Mobile Bar (<1024px) */}
         <div className="flex h-16 items-center justify-between lg:hidden">

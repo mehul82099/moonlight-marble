@@ -74,9 +74,6 @@ export default function RootLayout({
         >
           Skip to main content
         </a>
-        <div className="w-full bg-[#1a1714] px-4 py-2 text-center text-[11px] font-medium uppercase tracking-[0.14em] text-[#f2d675]">
-          Preview build prepared for {brandConfig.name} · unofficial, not affiliated
-        </div>
         <SiteHeader />
         <StickyUtilityRail />
         <main id="main-content" className="flex-1">
