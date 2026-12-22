@@ -1,8 +1,10 @@
 // Photo library: real images from the client's own Instagram (@moonlightstarmarblehub).
-// Every file below was checked by eye: temple and pooja-room photography only. Nine captures
-// in the pull were unrelated advertisements and one was a mosque-style jali facade, so those
-// are excluded rather than passed off as this business's temples. Order is manifest order;
-// the gallery re-orders by view count at build time from content/instagram-viewcounts.json.
+// Every file here was checked by eye against the post it came from. Excluded rather than
+// faked: two captures that were promo frames instead of the post's temple image, a
+// mosque-style jali facade (not a temple), and two real but weak shots (light switches and
+// a workshop background in frame). See content/photo-review.md for the per-shortcode notes.
+// Dimensions are the files' own pixels, not the manifest's. Order is manifest order; the
+// gallery re-orders by view count at build time from content/instagram-viewcounts.json.
 
 export interface Photo {
   order: number;
@@ -30,8 +32,20 @@ export const PHOTOS: Photo[] = [
     height: 1536,
     thumb: "/media/photos/DWbho1wis5H-400.webp",
     card: "/media/photos/DWbho1wis5H-800.webp",
-    full: "/media/photos/DWbho1wis5H-864.webp",
+    full: "/media/photos/DWbho1wis5H-800.webp",
     alt: "Divine elegance carved in every detail A masterpiece temple by Moonlight Star Marble Hub This exquisite marble temple is a masterpiece crafted",
+  },
+  {
+    order: 2,
+    shortcode: "DIUdvpgzVFO",
+    postUrl: "https://www.instagram.com/reel/DIUdvpgzVFO/",
+    type: "reel",
+    width: 940,
+    height: 1670,
+    thumb: "/media/photos/DIUdvpgzVFO-400.webp",
+    card: "/media/photos/DIUdvpgzVFO-800.webp",
+    full: "/media/photos/DIUdvpgzVFO-800.webp",
+    alt: "Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub MarbleTemple MarbleInlay",
   },
   {
     order: 4,
@@ -42,7 +56,7 @@ export const PHOTOS: Photo[] = [
     height: 1593,
     thumb: "/media/photos/DgC0YeMyhrS-400.webp",
     card: "/media/photos/DgC0YeMyhrS-800.webp",
-    full: "/media/photos/DgC0YeMyhrS-897.webp",
+    full: "/media/photos/DgC0YeMyhrS-800.webp",
     alt: "A new home deserves a divine beginning. Crafted with love, precision, and the finest quality white marble, this temple by Moonlight Star Marble",
   },
   {
@@ -54,7 +68,7 @@ export const PHOTOS: Photo[] = [
     height: 1448,
     thumb: "/media/photos/DeTn3W2M4sy-400.webp",
     card: "/media/photos/DeTn3W2M4sy-800.webp",
-    full: "/media/photos/DeTn3W2M4sy-818.webp",
+    full: "/media/photos/DeTn3W2M4sy-800.webp",
     alt: "Marble Luxury White Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream temple now!",
   },
   {
@@ -66,8 +80,20 @@ export const PHOTOS: Photo[] = [
     height: 2347,
     thumb: "/media/photos/Dadf5vGyzbB-400.webp",
     card: "/media/photos/Dadf5vGyzbB-800.webp",
-    full: "/media/photos/Dadf5vGyzbB-1320.webp",
+    full: "/media/photos/Dadf5vGyzbB-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
+  },
+  {
+    order: 7,
+    shortcode: "Daaar5BTqE4",
+    postUrl: "https://www.instagram.com/reel/Daaar5BTqE4/",
+    type: "reel",
+    width: 1215,
+    height: 2160,
+    thumb: "/media/photos/Daaar5BTqE4-400.webp",
+    card: "/media/photos/Daaar5BTqE4-800.webp",
+    full: "/media/photos/Daaar5BTqE4-800.webp",
+    alt: "A new home deserves a divine beginning. Crafted with love, precision, and the finest quality white marble, this temple by Moonlight Star Marble",
   },
   {
     order: 8,
@@ -78,7 +104,7 @@ export const PHOTOS: Photo[] = [
     height: 2160,
     thumb: "/media/photos/DaVQ4X2SgGM-400.webp",
     card: "/media/photos/DaVQ4X2SgGM-800.webp",
-    full: "/media/photos/DaVQ4X2SgGM-1215.webp",
+    full: "/media/photos/DaVQ4X2SgGM-800.webp",
     alt: "Elevate your home’s spiritual energy with pure elegance",
   },
   {
@@ -90,7 +116,7 @@ export const PHOTOS: Photo[] = [
     height: 2160,
     thumb: "/media/photos/DZNbk5tSXBi-400.webp",
     card: "/media/photos/DZNbk5tSXBi-800.webp",
-    full: "/media/photos/DZNbk5tSXBi-1216.webp",
+    full: "/media/photos/DZNbk5tSXBi-800.webp",
     alt: "Where Divine Art Meets Pure Elegance Bringing home a masterpiece crafted with devotion and perfection",
   },
   {
@@ -101,8 +127,8 @@ export const PHOTOS: Photo[] = [
     width: 790,
     height: 1402,
     thumb: "/media/photos/DYXR-G0Sda_-400.webp",
-    card: "/media/photos/DYXR-G0Sda_-790.webp",
-    full: "/media/photos/DYXR-G0Sda_-790.webp",
+    card: "/media/photos/DYXR-G0Sda_-400.webp",
+    full: "/media/photos/DYXR-G0Sda_-400.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -113,8 +139,8 @@ export const PHOTOS: Photo[] = [
     width: 556,
     height: 984,
     thumb: "/media/photos/DYNAfZSyJRR-400.webp",
-    card: "/media/photos/DYNAfZSyJRR-556.webp",
-    full: "/media/photos/DYNAfZSyJRR-556.webp",
+    card: "/media/photos/DYNAfZSyJRR-400.webp",
+    full: "/media/photos/DYNAfZSyJRR-400.webp",
     alt: "Where divine art meets timeless marble. Moonlight Star Marble Hub presents a breathtaking white marble mandir, intricately carved to bring peace",
   },
   {
@@ -126,7 +152,7 @@ export const PHOTOS: Photo[] = [
     height: 960,
     thumb: "/media/photos/DYL9_f2FJAQ-400.webp",
     card: "/media/photos/DYL9_f2FJAQ-800.webp",
-    full: "/media/photos/DYL9_f2FJAQ-960.webp",
+    full: "/media/photos/DYL9_f2FJAQ-800.webp",
     alt: "Photo shared by Moonlight Star Marble Hub on May 10, 2026 tagging @instagram, and @design",
   },
   {
@@ -138,7 +164,7 @@ export const PHOTOS: Photo[] = [
     height: 1667,
     thumb: "/media/photos/DX10cmlSZUY-400.webp",
     card: "/media/photos/DX10cmlSZUY-800.webp",
-    full: "/media/photos/DX10cmlSZUY-939.webp",
+    full: "/media/photos/DX10cmlSZUY-800.webp",
     alt: "“Where divinity meets craftsmanship. Experience the peace of a sanctuary carved in pure white marble. A timeless tribute to devotion by",
   },
   {
@@ -149,8 +175,8 @@ export const PHOTOS: Photo[] = [
     width: 507,
     height: 905,
     thumb: "/media/photos/DW_Jc0iCl3o-400.webp",
-    card: "/media/photos/DW_Jc0iCl3o-507.webp",
-    full: "/media/photos/DW_Jc0iCl3o-507.webp",
+    card: "/media/photos/DW_Jc0iCl3o-400.webp",
+    full: "/media/photos/DW_Jc0iCl3o-400.webp",
     alt: "Precision in every curve. ️ A masterpiece in progress by Moonlight Star Marble Hub. This temple isn’t just a structure; it’s an art piece carved",
   },
   {
@@ -162,7 +188,7 @@ export const PHOTOS: Photo[] = [
     height: 1536,
     thumb: "/media/photos/DVOVDzqEqqY-400.webp",
     card: "/media/photos/DVOVDzqEqqY-800.webp",
-    full: "/media/photos/DVOVDzqEqqY-864.webp",
+    full: "/media/photos/DVOVDzqEqqY-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -174,7 +200,7 @@ export const PHOTOS: Photo[] = [
     height: 1536,
     thumb: "/media/photos/DUx1wLqkq4j-400.webp",
     card: "/media/photos/DUx1wLqkq4j-800.webp",
-    full: "/media/photos/DUx1wLqkq4j-864.webp",
+    full: "/media/photos/DUx1wLqkq4j-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -185,9 +211,21 @@ export const PHOTOS: Photo[] = [
     width: 742,
     height: 1318,
     thumb: "/media/photos/DUf4o3vEsPg-400.webp",
-    card: "/media/photos/DUf4o3vEsPg-742.webp",
-    full: "/media/photos/DUf4o3vEsPg-742.webp",
+    card: "/media/photos/DUf4o3vEsPg-400.webp",
+    full: "/media/photos/DUf4o3vEsPg-400.webp",
     alt: "Get your dream fireplace now! Order from the comfort of your home. Now make your dreams come true. MarbleTemple MarbleInlay MarbleFlooring",
+  },
+  {
+    order: 20,
+    shortcode: "DUOIUeQDG8w",
+    postUrl: "https://www.instagram.com/reel/DUOIUeQDG8w/",
+    type: "reel",
+    width: 590,
+    height: 1042,
+    thumb: "/media/photos/DUOIUeQDG8w-400.webp",
+    card: "/media/photos/DUOIUeQDG8w-400.webp",
+    full: "/media/photos/DUOIUeQDG8w-400.webp",
+    alt: "Get your dream temple now! Order from the comfort of your home. Now make your dreams come true. MarbleTemple MarbleInlay MarbleFlooring",
   },
   {
     order: 21,
@@ -209,8 +247,8 @@ export const PHOTOS: Photo[] = [
     width: 742,
     height: 1320,
     thumb: "/media/photos/DTC0Y0ZkpAH-400.webp",
-    card: "/media/photos/DTC0Y0ZkpAH-742.webp",
-    full: "/media/photos/DTC0Y0ZkpAH-742.webp",
+    card: "/media/photos/DTC0Y0ZkpAH-400.webp",
+    full: "/media/photos/DTC0Y0ZkpAH-400.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -222,7 +260,19 @@ export const PHOTOS: Photo[] = [
     height: 2326,
     thumb: "/media/photos/DSuj7GXklYn-400.webp",
     card: "/media/photos/DSuj7GXklYn-800.webp",
-    full: "/media/photos/DSuj7GXklYn-1312.webp",
+    full: "/media/photos/DSuj7GXklYn-800.webp",
+    alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
+  },
+  {
+    order: 24,
+    shortcode: "DSSad4vks-V",
+    postUrl: "https://www.instagram.com/reel/DSSad4vks-V/",
+    type: "reel",
+    width: 574,
+    height: 1026,
+    thumb: "/media/photos/DSSad4vks-V-400.webp",
+    card: "/media/photos/DSSad4vks-V-400.webp",
+    full: "/media/photos/DSSad4vks-V-400.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -234,7 +284,7 @@ export const PHOTOS: Photo[] = [
     height: 4032,
     thumb: "/media/photos/DR9marQEseb-400.webp",
     card: "/media/photos/DR9marQEseb-800.webp",
-    full: "/media/photos/DR9marQEseb-2268.webp",
+    full: "/media/photos/DR9marQEseb-1600.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -246,7 +296,7 @@ export const PHOTOS: Photo[] = [
     height: 4032,
     thumb: "/media/photos/DR7INVWkkO5-400.webp",
     card: "/media/photos/DR7INVWkkO5-800.webp",
-    full: "/media/photos/DR7INVWkkO5-2268.webp",
+    full: "/media/photos/DR7INVWkkO5-1600.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -258,7 +308,7 @@ export const PHOTOS: Photo[] = [
     height: 1440,
     thumb: "/media/photos/DRjzdTwEuC1-400.webp",
     card: "/media/photos/DRjzdTwEuC1-800.webp",
-    full: "/media/photos/DRjzdTwEuC1-812.webp",
+    full: "/media/photos/DRjzdTwEuC1-800.webp",
     alt: "Marble inlay Flooring Luxury White Marble flooring Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your",
   },
   {
@@ -270,7 +320,7 @@ export const PHOTOS: Photo[] = [
     height: 1744,
     thumb: "/media/photos/DRZkHgnEiVv-400.webp",
     card: "/media/photos/DRZkHgnEiVv-800.webp",
-    full: "/media/photos/DRZkHgnEiVv-982.webp",
+    full: "/media/photos/DRZkHgnEiVv-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -282,7 +332,7 @@ export const PHOTOS: Photo[] = [
     height: 4032,
     thumb: "/media/photos/DRHuZqkEpVu-400.webp",
     card: "/media/photos/DRHuZqkEpVu-800.webp",
-    full: "/media/photos/DRHuZqkEpVu-2268.webp",
+    full: "/media/photos/DRHuZqkEpVu-1600.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -294,7 +344,7 @@ export const PHOTOS: Photo[] = [
     height: 1536,
     thumb: "/media/photos/DQ4H8_ikkdD-400.webp",
     card: "/media/photos/DQ4H8_ikkdD-800.webp",
-    full: "/media/photos/DQ4H8_ikkdD-864.webp",
+    full: "/media/photos/DQ4H8_ikkdD-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -306,7 +356,7 @@ export const PHOTOS: Photo[] = [
     height: 2300,
     thumb: "/media/photos/DQy9aVnEkR8-400.webp",
     card: "/media/photos/DQy9aVnEkR8-800.webp",
-    full: "/media/photos/DQy9aVnEkR8-1296.webp",
+    full: "/media/photos/DQy9aVnEkR8-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -318,7 +368,7 @@ export const PHOTOS: Photo[] = [
     height: 1536,
     thumb: "/media/photos/DQmDZmIks0R-400.webp",
     card: "/media/photos/DQmDZmIks0R-800.webp",
-    full: "/media/photos/DQmDZmIks0R-864.webp",
+    full: "/media/photos/DQmDZmIks0R-800.webp",
     alt: "Marble mosque Luxury Marble mosque Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream temple now!",
   },
   {
@@ -329,8 +379,20 @@ export const PHOTOS: Photo[] = [
     width: 600,
     height: 1066,
     thumb: "/media/photos/DQhggQcEhAd-400.webp",
-    card: "/media/photos/DQhggQcEhAd-600.webp",
-    full: "/media/photos/DQhggQcEhAd-600.webp",
+    card: "/media/photos/DQhggQcEhAd-400.webp",
+    full: "/media/photos/DQhggQcEhAd-400.webp",
+    alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
+  },
+  {
+    order: 35,
+    shortcode: "DQb3QSwkrj4",
+    postUrl: "https://www.instagram.com/reel/DQb3QSwkrj4/",
+    type: "reel",
+    width: 1184,
+    height: 2100,
+    thumb: "/media/photos/DQb3QSwkrj4-400.webp",
+    card: "/media/photos/DQb3QSwkrj4-800.webp",
+    full: "/media/photos/DQb3QSwkrj4-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
   {
@@ -342,7 +404,7 @@ export const PHOTOS: Photo[] = [
     height: 1800,
     thumb: "/media/photos/DQEQxbpEqET-400.webp",
     card: "/media/photos/DQEQxbpEqET-800.webp",
-    full: "/media/photos/DQEQxbpEqET-1016.webp",
+    full: "/media/photos/DQEQxbpEqET-800.webp",
     alt: "Marble Temple Luxury White Marble Ghar Mandir Beautiful design Premium Quality Full polished Made by Moonlight Star Marble Hub Get your dream",
   },
 ];
