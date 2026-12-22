@@ -33,7 +33,7 @@ export default function ContactPage() {
         eyebrow={`Connect With ${brandConfig.name}`}
         heading="Start Your Custom Sanctuary Consultation"
         subheading="Share your wall measurements, space photographs, or interior designer brief for a tailored 3D marble temple discussion."
-        image="/media/hero-sanctuary.svg"
+        image="/media/photos/hero-1920.webp"
         imageAlt="Moonlight Star Marble Hub consultation overview"
         primaryCtaLabel="Fill Consultation Form"
         primaryCtaHref="#enquire"

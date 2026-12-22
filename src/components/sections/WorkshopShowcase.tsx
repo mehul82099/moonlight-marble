@@ -6,20 +6,20 @@ import { ChevronLeft, ChevronRight, Maximize2, X } from "lucide-react";
 
 const GALLERY_ITEMS = [
   {
-    src: "/media/craft-atelier.svg",
-    alt: "Custom 3D marble temple elevation drafting and joinery overview",
+    src: "/media/photos/DQmDZmIks0R-800.webp",
+    alt: "Hand-carved marble pillar detail",
     title: "3D Sanctuary Elevation & Joinery",
     caption: "Every pillar, arch, and inlay border is mapped around your room height before carving.",
   },
   {
-    src: "/media/tier-classic.svg",
-    alt: "Architectural elevation of a fluted-pillar white marble mandir pavilion",
+    src: "/media/photos/DIUdvpgzVFO-800.webp",
+    alt: "White marble mandir with peacock arch and gold Om panel",
     title: "Fluted Pillar & Toran Geometry",
     caption: "Balanced column spacing designed around multi-deity seating and daily worship.",
   },
   {
-    src: "/media/international-crate.svg",
-    alt: "Protective modular marble packaging illustration for domestic and international transit",
+    src: "/media/photos/DRZkHgnEiVv-800.webp",
+    alt: "Carved marble temple installed in a finished room",
     title: "Protective Modular Crating",
     caption: "Numbered sections organized for careful transit and coordinated destination setup.",
   },

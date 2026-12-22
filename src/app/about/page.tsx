@@ -38,7 +38,7 @@ export default function AboutPage() {
         eyebrow={`${brandConfig.name} · ${brandConfig.handle}`}
         heading="About Moonlight Star Marble Hub"
         subheading="Creating calm, architecturally balanced marble home temples and dedicated pooja spaces through custom 3D consultation."
-        image="/media/craft-atelier.svg"
+        image="/media/photos/DQmDZmIks0R-800.webp"
         imageAlt="Moonlight Star Marble Hub studio elevation philosophy"
         primaryCtaLabel="Book a Consultation"
         primaryCtaHref="#enquire"
@@ -95,7 +95,7 @@ export default function AboutPage() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-xl border border-[#e8dcc2] bg-[#fffbf0] p-3 shadow-sm">
               <img
-                src="/media/craft-atelier.svg"
+                src="/media/photos/DQmDZmIks0R-800.webp"
                 alt="Architectural temple proportion and carving elevation illustration"
                 width={1200}
                 height={900}

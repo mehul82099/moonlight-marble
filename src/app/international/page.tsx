@@ -51,7 +51,7 @@ export default function InternationalPage() {
         eyebrow="Global Consultation & Crating Inquiries"
         heading="Worldwide Marble Temple Planning"
         subheading={`Start with a custom 3D architectural layout designed around your residence, with shipping and crating terms confirmed per destination by ${brandConfig.name}.`}
-        image="/media/international-crate.svg"
+        image="/media/photos/DRZkHgnEiVv-800.webp"
         imageAlt="Protective modular crating concept for custom marble temple dispatch"
         primaryCtaLabel="Request International Quote"
         primaryCtaHref="#enquire"

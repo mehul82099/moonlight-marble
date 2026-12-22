@@ -40,10 +40,10 @@ export const metadata: Metadata = {
     url: brandConfig.siteUrl,
     images: [
       {
-        url: "/media/hero-sanctuary.svg",
+        url: "/media/photos/hero-1920.webp",
         width: 1920,
         height: 1080,
-        alt: `${brandConfig.name} marble temple elevation illustration`,
+        alt: `${brandConfig.name} Carved white marble temple`,
       },
     ],
   },

@@ -30,7 +30,7 @@ export default function CustomSanctuariesPage() {
         eyebrow="Architectural Commissions"
         heading="Custom 3D Marble Sanctuaries"
         subheading="Commission a bespoke spiritual focal point planned in 3D from floor plinth to shikhar or arch crown."
-        image="/media/tier-bespoke.svg"
+        image="/media/photos/DQy9aVnEkR8-800.webp"
         imageAlt="Custom 3D architectural marble sanctuary elevation drawing"
         primaryCtaLabel="Start Custom Commission"
         primaryCtaHref="#enquire"

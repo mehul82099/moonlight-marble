@@ -2,6 +2,7 @@ import React from "react";
 import type { Metadata } from "next";
 import { HomePageClient } from "@/components/sections/HomePageClient";
 import { brandConfig } from "@/data/brand";
+import { getGallery } from "@/lib/gallery";
 
 export const metadata: Metadata = {
   title: `${brandConfig.name} | Luxury Marble Temples & Custom 3D Sanctuary Design`,
@@ -13,5 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default function HomePage() {
-  return <HomePageClient />;
+  // Resolved on the server at build time so the client bundle never touches the filesystem.
+  const gallery = getGallery(12);
+  return <HomePageClient gallery={gallery} />;
 }

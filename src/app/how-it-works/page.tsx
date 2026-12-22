@@ -30,7 +30,7 @@ export default function HowItWorksPage() {
         eyebrow="Transparent Consultation Process"
         heading="How Your Custom Marble Temple Works"
         subheading="Five structured stages from sharing room measurements to 3D visualization, crafting updates, and coordinated delivery."
-        image="/media/design-hub-plan.svg"
+        image="/media/photos/DX10cmlSZUY-800.webp"
         imageAlt="2D and 3D marble temple architectural design process"
         primaryCtaLabel="Start Step 1 Consultation"
         primaryCtaHref="#enquire"

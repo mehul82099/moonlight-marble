@@ -30,7 +30,7 @@ export default function PoojaRoomsPage() {
         eyebrow="Dedicated Sanctuary Architecture"
         heading="Bespoke Marble Pooja Rooms"
         subheading="Full-wall panels, lattice screens, and integrated storage coordinated harmoniously with your home interiors."
-        image="/media/tier-grand.svg"
+        image="/media/photos/DR9marQEseb-800.webp"
         imageAlt="Dedicated marble pooja room sanctuary elevation"
         primaryCtaLabel="Plan Your Pooja Room"
         primaryCtaHref="#enquire"
