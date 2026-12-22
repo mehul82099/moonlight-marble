@@ -62,7 +62,7 @@ export const HEADER_NAV: NavItem[] = [
       {
         label: "Marble Temples",
         href: "/marble-temples",
-        image: "/media/photos/DIUdvpgzVFO-800.webp",
+        image: "/media/tier-classic.svg",
         alt: "Classic fluted-pillar marble temple concept",
       },
       {

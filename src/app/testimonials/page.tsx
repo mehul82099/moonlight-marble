@@ -27,7 +27,7 @@ export default function TestimonialsPage() {
         eyebrow="Homeowner & Designer Feedback"
         heading="Client Sanctuary Stories"
         subheading="Verified project testimonials published only with direct customer review confirmation and consent."
-        image="/media/photos/DIUdvpgzVFO-800.webp"
+        image="/media/tier-classic.svg"
         imageAlt="Custom pillared marble home temple elevation"
         primaryCtaLabel="Start Your Consultation"
         primaryCtaHref="#enquire"

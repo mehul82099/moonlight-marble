@@ -86,7 +86,7 @@ export const FOUR_CRAFTING_STAGES: CraftingStage[] = [
     title: "Detailing & Surface Finishing",
     body: "Inlay borders, pedestal trims, and subtle metallic accents are aligned carefully against the approved 3D elevation.",
     takeaway: "Cohesive finish across every visible plane.",
-    image: "/media/photos/DIUdvpgzVFO-800.webp",
+    image: "/media/tier-classic.svg",
     alt: "Marble temple pillar and halo detailing concept",
   },
   {

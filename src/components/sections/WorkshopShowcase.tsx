@@ -12,7 +12,7 @@ const GALLERY_ITEMS = [
     caption: "Every pillar, arch, and inlay border is mapped around your room height before carving.",
   },
   {
-    src: "/media/photos/DIUdvpgzVFO-800.webp",
+    src: "/media/tier-classic.svg",
     alt: "White marble mandir with peacock arch and gold Om panel",
     title: "Fluted Pillar & Toran Geometry",
     caption: "Balanced column spacing designed around multi-deity seating and daily worship.",
