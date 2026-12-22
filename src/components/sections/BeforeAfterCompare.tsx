@@ -81,7 +81,7 @@ export function BeforeAfterCompare() {
           >
             {/* Base layer (Right / After) */}
             <img
-              src="/media/compare-sanctuary.svg"
+              src="/media/photos/DSSad4vks-V-800.webp"
               alt="Finished bespoke carved marble sanctuary elevation"
               width={1200}
               height={800}

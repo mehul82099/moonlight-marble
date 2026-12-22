@@ -51,7 +51,7 @@ export default function ForDesignersPage() {
         eyebrow="Trade & Architectural Collaboration"
         heading="Built Alongside Interior Designers & Architects"
         subheading={`Coordinate bespoke 3D marble mandir elevations, electrical lighting cues, and dimensional drawings directly with ${brandConfig.name}.`}
-        image="/media/design-hub-plan.svg"
+        image="/media/photos/DX10cmlSZUY-800.webp"
         imageAlt="2D and 3D architectural planning drawing for interior designers"
         primaryCtaLabel="Submit Designer Brief"
         primaryCtaHref="#enquire"

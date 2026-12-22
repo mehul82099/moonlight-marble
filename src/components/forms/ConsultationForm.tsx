@@ -188,7 +188,7 @@ export function ConsultationForm({
         {!compact && (
           <div className="hidden lg:block lg:col-span-6 relative min-h-[560px] bg-[#1a1714]">
             <img
-              src="/media/tier-grand.svg"
+              src="/media/photos/DR9marQEseb-800.webp"
               alt="Custom marble home temple sanctuary illustration"
               width={800}
               height={1000}

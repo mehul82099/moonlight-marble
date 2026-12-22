@@ -15,9 +15,13 @@ const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/+$/, "") ||
   "http://localhost:3000";
 
-const confirmedPhone = process.env.NEXT_PUBLIC_CONFIRMED_PHONE?.trim() || "";
+// Published by the business itself: repeated as the contact number at the end of
+// nearly every caption on @moonlightstarmarblehub.
+// Source: Instagram captions, pulled 2026-12-22. Override with NEXT_PUBLIC_CONFIRMED_PHONE.
+const confirmedPhone =
+  process.env.NEXT_PUBLIC_CONFIRMED_PHONE?.trim() || "+91 8005522523";
 const confirmedWhatsapp =
-  process.env.NEXT_PUBLIC_CONFIRMED_WHATSAPP?.trim() || "";
+  process.env.NEXT_PUBLIC_CONFIRMED_WHATSAPP?.trim() || "+91 8005522523";
 const confirmedEmail = process.env.NEXT_PUBLIC_CONFIRMED_EMAIL?.trim() || "";
 const confirmedAddress =
   process.env.NEXT_PUBLIC_CONFIRMED_ADDRESS?.trim() || "";

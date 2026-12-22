@@ -29,7 +29,7 @@ export default function FaqPage() {
         eyebrow="Planning & Consultation Guide"
         heading="Frequently Asked Questions"
         subheading="Everything homeowners and interior designers commonly ask before starting a custom 3D marble temple commission."
-        image="/media/design-hub-plan.svg"
+        image="/media/photos/DX10cmlSZUY-800.webp"
         imageAlt="Custom marble temple planning and dimension drawing"
         primaryCtaLabel="Ask via Consultation Form"
         primaryCtaHref="#enquire"

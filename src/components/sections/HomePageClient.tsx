@@ -15,6 +15,7 @@ import { ProjectPortfolioGrid } from "@/components/sections/ProjectPortfolioGrid
 import { BeforeAfterCompare } from "@/components/sections/BeforeAfterCompare";
 import { TestimonialSection } from "@/components/sections/TestimonialSection";
 import { ConsultationForm } from "@/components/forms/ConsultationForm";
+import { PhotoGallery } from "@/components/sections/PhotoGallery";
 
 function subscribeQuery(callback: () => void) {
   window.addEventListener("popstate", callback);
@@ -131,8 +132,8 @@ export function HomePageClient() {
           <div className="lg:col-span-7">
             <div className="overflow-hidden rounded-lg border border-[#e8dcc2] bg-white shadow-md">
               <img
-                src="/media/design-hub-plan.svg"
-                alt="2D and 3D marble temple architectural design consultation sheet"
+                src="/media/photos/DX10cmlSZUY-800.webp"
+                alt="Pillared marble temple room with carved arches"
                 width={1200}
                 height={800}
                 loading="lazy"
@@ -149,7 +150,7 @@ export function HomePageClient() {
         className="relative overflow-hidden bg-[#14110e] py-16 px-5 text-white"
       >
         <img
-          src="/media/hero-sanctuary.svg"
+          src="/media/photos/hero-1920.webp"
           alt=""
           aria-hidden="true"
           width={1920}
@@ -192,6 +193,9 @@ export function HomePageClient() {
 
       {/* 9. Filterable Sanctuary Styles Grid */}
       <ProjectPortfolioGrid onEnquireStyle={handleEnquireStyle} />
+
+      {/* 9b. Real project photography, ordered by Instagram view count */}
+      <PhotoGallery limit={12} />
 
       {/* 10. Conditional Approved Testimonials (omitted while 0 verified testimonials exist) */}
       <TestimonialSection omitWhenEmpty />
