@@ -1,6 +1,6 @@
 import React from "react";
 import { Play } from "lucide-react";
-import { formatViews, getGallery } from "@/lib/gallery";
+import { formatViews, type GalleryResult } from "@/lib/views";
 
 /**
  * Real project photos from @moonlightstarmarblehub, ordered by Instagram view
@@ -9,17 +9,17 @@ import { formatViews, getGallery } from "@/lib/gallery";
  * re-orders the gallery on the next build without touching this file.
  */
 export function PhotoGallery({
-  limit = 12,
+  gallery,
   heading = "Recent Work From the Workshop",
   intro = "Carved marble temples and pooja rooms built for homes in India and shipped worldwide. Ordered by the posts our audience watched most.",
   id = "recent-work",
 }: {
-  limit?: number;
+  gallery: GalleryResult;
   heading?: string;
   intro?: string;
   id?: string;
 }) {
-  const { items, source, stale } = getGallery(limit);
+  const { items, source, stale } = gallery;
   if (items.length === 0) return null;
 
   return (
@@ -76,7 +76,7 @@ export function PhotoGallery({
         )}
         {source === "viewcounts" && stale && (
           <p className="mt-6 text-center text-xs text-[#6b6357]">
-            View counts were last refreshed more than {45} days ago.
+            View counts were last refreshed more than 45 days ago.
           </p>
         )}
       </div>

@@ -16,6 +16,7 @@ import { BeforeAfterCompare } from "@/components/sections/BeforeAfterCompare";
 import { TestimonialSection } from "@/components/sections/TestimonialSection";
 import { ConsultationForm } from "@/components/forms/ConsultationForm";
 import { PhotoGallery } from "@/components/sections/PhotoGallery";
+import type { GalleryResult } from "@/lib/views";
 
 function subscribeQuery(callback: () => void) {
   window.addEventListener("popstate", callback);
@@ -30,7 +31,7 @@ function getServerConfig() {
   return "";
 }
 
-export function HomePageClient() {
+export function HomePageClient({ gallery }: { gallery: GalleryResult }) {
   const [clickedConfig, setClickedConfig] = useState("");
   const urlConfig = useSyncExternalStore(
     subscribeQuery,
@@ -195,7 +196,7 @@ export function HomePageClient() {
       <ProjectPortfolioGrid onEnquireStyle={handleEnquireStyle} />
 
       {/* 9b. Real project photography, ordered by Instagram view count */}
-      <PhotoGallery limit={12} />
+      <PhotoGallery gallery={gallery} />
 
       {/* 10. Conditional Approved Testimonials (omitted while 0 verified testimonials exist) */}
       <TestimonialSection omitWhenEmpty />
